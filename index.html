@@ -291,7 +291,7 @@ button.mini{min-height:0;padding:5px 12px;font-size:12.5px;margin-top:8px}
 <div id="app">
   <div class="egg">
   <div class="charm" aria-hidden="true"><span class="ring"></span><svg class='bow' viewBox='0 0 92 34'><path d='M46 17C36 2 12 2 12 15c0 12 24 14 34 2z'/><path d='M46 17C56 2 80 2 80 15c0 12-24 14-34 2z'/><path d='M42 20l-8 14 7-2 3 3 2-14zM50 20l8 14-7-2-3 3-2-14z'/><circle cx='46' cy='17' r='6'/><ellipse class='hl' cx='24' cy='10' rx='6' ry='2.5'/><ellipse class='hl' cx='68' cy='10' rx='6' ry='2.5'/></svg></div>
-  <div class="screen"><div class="lcd"><h1 class="brand">他媽他媽哥池<i>v0.38</i></h1><span class="chip" id="clk"></span><span class="chip" id="coin"></span></div><div id="mapv" hidden></div><div id="dockv" hidden></div><div id="room">
+  <div class="screen"><div class="lcd"><h1 class="brand">他媽他媽哥池<i>v0.37</i></h1><span class="chip" id="clk"></span><span class="chip" id="coin"></span></div><div id="mapv" hidden></div><div id="dockv" hidden></div><div id="room">
    <div class="floor"></div>
    <div class="f" id="ball" style="left:54%;top:88%;font-size:20px;z-index:88"><span></span></div>
    <div class="sp" id="fr" hidden><div class="bub"></div><div class="in"></div></div>
@@ -353,8 +353,7 @@ menus:{
  home:[{k:'feed',i:'rice',t:'餵食',lv:1,c:'--butter'},{k:'pat',i:'hand',t:'摸頭',lv:1,c:'--pink'},{k:'play',i:'ball',t:'玩耍',lv:2,c:'--mint'},{k:'bathe',i:'bubble',t:'洗澡',lv:2,c:'--blue'},{k:'sleep',i:'moon',t:'睡覺',lv:1,c:'--lav'},{k:'games',i:'game',t:'小遊戲',lv:4,c:'--peach'},{k:'deco',i:'brush',t:'裝修',lv:3,c:'--pink'},{k:'mail',i:'mail',t:'信箱',lv:1,c:'--butter'}],
  out:[{k:'food',i:'shop',t:'便利店',lv:3,c:'--butter',d:'食物・洗澡・收藏'},{k:'goods',i:'gift',t:'雜貨店',lv:3,c:'--pink',d:'玩具・家具・牆紙'},{k:'clinic',i:'plus',t:'診所',lv:3,c:'--mint',d:'看醫生'},{k:'adv',i:'star',t:'大冒險',lv:4,c:'--blue',d:'即時出發'}],
  book:[{k:'records',i:'book',t:'回憶',lv:1,c:'--pink'},{k:'awayh',i:'clock',t:'你不在時',lv:1,c:'--blue'},{k:'friends',i:'paw',t:'朋友',lv:5,c:'--butter'},{k:'lvinfo',i:'heart',t:'親密度',lv:1,c:'--lav'},{k:'save',i:'disk',t:'存檔',lv:1,c:'--mint'},{k:'upd',i:'note',t:'更新',lv:1,c:'--peach'}]},
-upd:[{v:'0.38',items:["修正：沒有擺出來的傢俱，不會再出現在tama醬的心聲、家人的對話和信件裏（例如沒有暖爐時說暖爐的話）。電視、鋼琴、魚缸、沙發、盆栽、地球儀、掛畫、Disco球和新傢俱都一併檢查；「好想有一個暖爐」這類想要的話照樣會說。", "人類會談論新傢俱了：營火、串燒烤爐、被爐、金庫門、他媽門門牌、兩款新畫框、凶腹袋托盤、唱片機、電腦、畫架和望遠鏡，每件都有通用台詞，其中十七位人類有自己的說法。點客廳的人時偶爾會聊到。", "人類和吉祥物會對話了：吉祥物在客廳走到人類旁邊時，或你點人類時，雙方會一來一回說一句。十七位人類對三隻吉祥物各有專屬對話。", "修正：在睡房吹泡泡時切到客廳，泡泡不會再在客廳憑空出現（切回睡房還看得到）。", "凶腹袋被輝夜綁了一個蝴蝶結，到現在還不肯拆。"]},
-{v:'0.37',items:["傢俱有新圖了！門、Disco球、鋼琴、暖爐都換上了新畫的樣子；鋼琴、暖爐、Disco球也終於有自己的款式可以換（例如玩具電子琴、被爐、串燒烤爐）。門也可以在雜貨店換款式（金庫門、他媽門），有人來的時候會真的打開。", "新傢俱：小櫃子（睡房固定傢俱，可換小方桌和凶腹袋托盤）、唱片機（可換組合音響）、電腦（可換打字機和全息電腦）、畫架、望遠鏡。tama醬會去聽唱片、用電腦、畫畫（畫完的畫會留在畫架上，有時會不小心抹花）和看望遠鏡（晚上比較常去）。", "部分傢俱共用同一個位置，同一時間只能擺一樣：魚缸、唱片機和電腦都放在小櫃子上面；鋼琴、畫架和望遠鏡放在睡房的角落。擺出其中一樣時，同一位置的另一樣會自動收回倉庫，「裝修」和商品說明裏都有寫。", "掛畫新增兩款畫框（螢幕畫框、金色雕花畫框），整幅掛畫往右移了一點，讓出位置給新的門。", "吉祥物來串門的時候，不會同時寄信過來了；紀念品也會等它回去之後才寄到。人類在客廳的時候也一樣，不會同時收到他的信。", "唱片機播的是tama醬自己挑的歌。歌名全部叫〈串燒〉。"]},
+upd:[{v:'0.37',items:["傢俱有新圖了！門、Disco球、鋼琴、暖爐都換上了新畫的樣子；鋼琴、暖爐、Disco球也終於有自己的款式可以換（例如玩具電子琴、被爐、串燒烤爐）。門也可以在雜貨店換款式（金庫門、他媽門），有人來的時候會真的打開。", "新傢俱：小櫃子（睡房固定傢俱，可換小方桌和凶腹袋托盤）、唱片機（可換組合音響）、電腦（可換打字機和全息電腦）、畫架、望遠鏡。tama醬會去聽唱片、用電腦、畫畫（畫完的畫會留在畫架上，有時會不小心抹花）和看望遠鏡（晚上比較常去）。", "部分傢俱共用同一個位置，同一時間只能擺一樣：魚缸、唱片機和電腦都放在小櫃子上面；鋼琴、畫架和望遠鏡放在睡房的角落。擺出其中一樣時，同一位置的另一樣會自動收回倉庫，「裝修」和商品說明裏都有寫。", "掛畫新增兩款畫框（螢幕畫框、金色雕花畫框），整幅掛畫往右移了一點，讓出位置給新的門。", "吉祥物來串門的時候，不會同時寄信過來了；紀念品也會等它回去之後才寄到。人類在客廳的時候也一樣，不會同時收到他的信。", "唱片機播的是tama醬自己挑的歌。歌名全部叫〈串燒〉。"]},
 {v:'0.36',items:["tama醬的第二種睡相（歪頭流口水）和第二種摸頭反應（一臉「哼」）終於會出現了：睡相每次入睡隨機二選一，摸頭有三分之一機會是「哼」的版本。", "房間地上那顆球換成新畫的圖了。", "玩具和家具都有自己的商品說明，包括每一款家具款式（例如秘密帳篷、他媽電視、凶腹袋水族箱）。", "客人提到吉祥物形狀家具的機會提高了：只要房間擺著凶腹袋水族箱、殺人兔書架、凶腹袋玩偶或殺人兔玩偶，點客人時大約五次有一次會聊到。", "人在倉骨家的客廳時，就不會同時出現在店裏當店員、在學校、在診所或在外面偶遇。學校那位剛好在你家的話，他今天在學校的位置會空著。", "tama醬睡覺時流了口水。它堅持那是果凍的正常分泌物。"]},
 {v:'0.35',items:["玩具有圖了！球、彈力球、積木、毛線球、紙飛機、泡泡罐都換上了新畫的圖，玩耍時飛來飛去的也是新圖。積木每次隨機飛出其中一塊，吹泡泡時會在 tama醬旁邊播放泡泡棒動畫。", "雜貨店新增 7 件玩具：超小他媽玩偶、他媽卡、紅白球、冰球、奇怪的舊手機、玩具槍、攝影機，各有自己的玩耍台詞。", "tama醬按下紅白球中間的按鈕，等了三分鐘。甚麼都沒有發生。它決定這是一顆很害羞的球。"]},
 {v:'0.34',items:["店面貨架：卡片左右的留白收窄，說明文字不會再擠成很窄的一條；雜貨店的「牆紙地板」分頁改名「壁紙」。", "收藏品大改：每件收藏品都有效用，擁有就生效，不用裝備（例如某項數值下降得慢一點、每日軍費增加、商店折扣、學到地球知識的機會增加、大冒險冷卻縮短等）。", "新增 21 件「人類的贈禮」：和每位人類「一起做點甚麼」（招牌互動）時，有機會收到他們送的收藏品。", "便利店新增兩件收藏品：圖書館借書證、倉骨家門牌模型。原有的鑰匙圈和水族館年卡也有了效用說明。", "吉祥物朋友寄來的紀念品也有小小的效果：善良的貓讓心情下降慢一點，凶腹袋讓飽足下降慢一點，コロサギ讓大冒險冷卻短一點。", "「手帳 → 回憶」新增「收藏」分頁：列出所有收藏品、還沒拿到的提示，以及目前加起來的效果。新增成就「收藏櫃」「柚也羨慕的收藏」。", "柚看了看tama醬的收藏，默默地把自己的收藏小盒分了一格出來。"]},
@@ -903,7 +902,7 @@ Object.entries(MORE.doc).forEach(([id,m])=>Object.entries(m).forEach(([k,v])=>DA
    ENGINE 引擎
    ============================================================ */
 const KEY='tamaGotchi.save',KEYB='tamaGotchi.backup',KEYV='tamaGotchi.seenV',SV=DATA.SV;
-const $=s=>document.querySelector(s),clamp=(v,a=0,b=100)=>Math.max(a,Math.min(b,v)),R=(a,b)=>a+Math.random()*(b-a),now=()=>Date.now(),pick=a=>{if(a&&a.length>1){const b=a.filter(furnOk);if(b.length&&b.length<a.length)a=b}return a[Math.floor(Math.random()*a.length)]};
+const $=s=>document.querySelector(s),clamp=(v,a=0,b=100)=>Math.max(a,Math.min(b,v)),R=(a,b)=>a+Math.random()*(b-a),now=()=>Date.now(),pick=a=>a[Math.floor(Math.random()*a.length)];
 const FRS=DATA.friends,FR=id=>FRS.find(f=>f.id===id),IT=id=>DATA.items.find(x=>x.id===id),ED=i=>i.t==='wall'||i.t==='floor',ILL=DATA.ill,DOC=DATA.doctors;
 const SPOTS={bed:[19,80],plush:[80,92],shelf:[85,79],ball:[52,86],bowl:[25,97],mid:[50,82],front:[50,88]};
 const POSTS=BIN.post,PID=id=>POSTS.find(p=>p.id===id);
@@ -968,9 +967,6 @@ Object.assign(DATA.mdesc,{
  PC_2:'一個字一個字敲出來的打字機。侵略報告寫得很慢，但很有氣勢。',
  PC_3:'投影出浮空螢幕的電腦。塔瑪星的技術？其實是雜貨店買的。'});
 let actT=0,easelEnd=0,doorT=0;
-
-function furnOk(x){let t=typeof x==='string'?x:Array.isArray(x)?x.flat(3).filter(v=>typeof v==='string').join(''):'';if(!t||/想有|想要|夢|買/.test(t))return true;let S;try{S=st}catch(e){return true}if(!S||!S.furn)return true;
- return [['暖爐','warm'],['營火','warm'],['被爐','warm'],['鋼琴','piano'],['魚缸','fish'],['水族箱','fish'],['沙發','couch'],['盆栽','plant'],['地球儀','globe'],['電視','tv'],['掛畫','frame'],['Disco','disco'],['唱片','music'],['畫架','easel'],['望遠鏡','scope']].every(([w,id])=>!t.includes(w)||(S.inv[id]&&S.furn.includes(id)))}
 function sanitize(r){const d=def();if(!r||typeof r!=='object'||Array.isArray(r))return d;const T=now(),ts=t=>num(t,0,T+864e5,T),t0=t=>num(t,0,T+864e5,0),o=k=>r[k]&&typeof r[k]==='object'&&!Array.isArray(r[k])?r[k]:{};
  for(const k in d.s)d.s[k]=num(o('s')[k],0,k==='fr'?1e6:100,d.s[k]);
  for(const k in d.p)d.p[k]=num(o('p')[k],0,40,0);
@@ -1231,7 +1227,7 @@ function rmswDraw(){const w=$('#rmsw');if(!w)return;const k=st.view+st.rm+(famS?
 function nbub(which,msg,face){const el=$('#'+which);if(!el||el.hidden)return;const id=which==='fam'?famS.id:famS.g.id;el.querySelector('img').src=NI(ART_ON[id],face||2);const b=el.querySelector('.bub');b.textContent=msg;b.classList.add('on');b._ts=now();bubSoon();clearTimeout(el._t);el._t=setTimeout(()=>{b.classList.remove('on');el.querySelector('img').src=NI(ART_ON[id],1)},3800)}
 function mfKeys(){return[['fish','FISH_3'],['shelf','SHELF_2'],['plush','KINAKU_DOLL'],['plush','KOROSAGI_DOLL']].filter(([k,m])=>slotShown(k)&&slotModel(k)===m).map(x=>x[1])}
 function mfLine(id){const K=mfKeys();if(!K.length)return null;const M=DATA.mf[pick(K)];return pick(M.id[id]||M.gen)}
-function extraTalk(id){const r=Math.random();if(DATA.meta[id]&&r<.1)return pick(DATA.meta[id]);const K=[['fish','FISH_3'],['shelf','SHELF_2'],['plush','KINAKU_DOLL'],['plush','KOROSAGI_DOLL']].filter(([k,m])=>slotShown(k)&&slotModel(k)===m).map(x=>x[1]);if(K.length&&r<.3){const M=DATA.mf[pick(K)];return pick(M.id[id]||M.gen)}if(r<.45){const L=nfLine(id);if(L)return L}if(vis&&(vis.rm||'bed')==='living'&&r<.7){const x=hmPick(id);if(x){setTimeout(()=>{if(vis){bub(x[1],1);setMas('h',1800)}},2400);return x[0]}}return null}
+function extraTalk(id){const r=Math.random();if(DATA.meta[id]&&r<.1)return pick(DATA.meta[id]);const K=[['fish','FISH_3'],['shelf','SHELF_2'],['plush','KINAKU_DOLL'],['plush','KOROSAGI_DOLL']].filter(([k,m])=>slotShown(k)&&slotModel(k)===m).map(x=>x[1]);if(K.length&&r<.3){const M=DATA.mf[pick(K)];return pick(M.id[id]||M.gen)}return null}
 function npcFx(){const t=now();if(t-famFx>6e4){famFx=t;st.s.happy+=3;st.s.fr+=1;fix()}}
 function npcTalk(which,pairOnly){const t=now();if(!famS||t-npcT<1200)return;npcT=t;famS.lastT=t;const r=Math.random(),tamaHere=st.rm==='living'&&!st.sl.on;
  if(which==='fam'){const D=DATA.fam[famS.id];if(famS.zz){const Z=DATA.famZ[famS.id];if(Z){nbub('fam',pick(Z.say),1);npcFx();return}}
@@ -1253,7 +1249,7 @@ function npcTalk(which,pairOnly){const t=now();if(!famS||t-npcT<1200)return;npcT
  {const x=extraTalk(g.id);if(x){nbub('guest',x,2);npcFx();return}}nbub('guest',pick(G.say),pick([1,2,3]));npcFx()}
 
 // ---- 信件：每日登入（塔瑪星軍費）與朋友來信 ----
-function pickFresh(arr,tag){const used=new Set(st.lu.filter(x=>Math.floor(x/100)===tag).map(x=>x%100));let c=arr.map((_,i)=>i).filter(i=>!used.has(i));if(!c.length){st.lu=st.lu.filter(x=>Math.floor(x/100)!==tag);c=arr.map((_,i)=>i)}{let c2=c.filter(i=>furnOk(arr[i]));if(!c2.length)c2=arr.map((_,i)=>i).filter(i=>furnOk(arr[i]));if(c2.length)c=c2}const i=pick(c);st.lu.push(tag*100+i);if(st.lu.length>40)st.lu.shift();return arr[i]}
+function pickFresh(arr,tag){const used=new Set(st.lu.filter(x=>Math.floor(x/100)===tag).map(x=>x%100));let c=arr.map((_,i)=>i).filter(i=>!used.has(i));if(!c.length){st.lu=st.lu.filter(x=>Math.floor(x/100)!==tag);c=arr.map((_,i)=>i)}const i=pick(c);st.lu.push(tag*100+i);if(st.lu.length>40)st.lu.shift();return arr[i]}
 function trimLet(){const keep=[],rest=[];st.let.forEach(l=>(l.k?keep:rest).push(l));if(rest.length>40){const cut=new Set(rest.slice(40));st.let=st.let.filter(l=>!cut.has(l))}}
 function sendLet(f,m,g){st.let.unshift({t:now(),f,m,u:1,g:g||''});trimLet()}
 function hqLetter(c){const H=DATA.hq;let m=pick(H.greet)+'<br>'+pickFresh(H.news,1)+'<br>'+pickFresh(H.order,2)+'<br>'+pick(H.close);if(Math.random()<.6)m+='<br><small>'+pickFresh(H.ps,3)+'</small>';sendLet('塔瑪星總部',m,'軍費 '+c+' 枚')}
@@ -1279,7 +1275,7 @@ function frRoom(to){const el=$('#fr'),fr=vis.rm||'bed',ex=RMEX[fr],en=RMEX[to];i
 function frMove(t){if(!vis)return;const el=$('#fr');if(!el||el.hidden)return;if(!vis.nosw&&Math.random()<.22)return frRoom((vis.rm||'bed')==='bed'?'living':'bed');vis.nosw=0;const sp=pick(frSpots()),p=sp[1],k=sp[0];vis.mv=t+R(9e3,16e3);const same=(vis.rm||'bed')===st.rm;
  el.style.left=clamp(p[0]+(same&&Math.abs(p[0]-st.x)<12?(p[0]<50?13:-13):0),8,92)+'%';el.style.top=clamp(p[1],60,98)+'%';el.style.zIndex=Math.round(p[1])+(k==='bed'?6:2);el.classList.add('walking');
  setTimeout(()=>{if(!vis)return;el.classList.remove('walking');const f=vis.id,mdl=DATA.fm[k]?slotModel(k):'',sp2=DATA.fspec[f]&&DATA.fspec[f][mdl],pool=DATA.ff[f]&&DATA.ff[f][k];
-  if(k==='fam'&&famS&&Math.random()<.6){const g=famS.g&&Math.random()<.4;if(hmSay(g?famS.g.id:famS.id,g?'guest':'fam'))return}const L=sp2&&Math.random()<.75?sp2:pool;if(L&&L.length){bub(pick(L).replace('{n}',famS?NPCN(famS.id):'客人'),1);setMas(Math.random()<.5?'q':'h',1600);if(sp2&&L===sp2){st.fs[f]=clamp((st.fs[f]??10)+.5);dayHit('frfurn',FR(f).name)}}},2700)}
+  const L=sp2&&Math.random()<.75?sp2:pool;if(L&&L.length){bub(pick(L).replace('{n}',famS?NPCN(famS.id):'客人'),1);setMas(Math.random()<.5?'q':'h',1600);if(sp2&&L===sp2){st.fs[f]=clamp((st.fs[f]??10)+.5);dayHit('frfurn',FR(f).name)}}},2700)}
 
 // ---- 呼喚人類（免費，有冷卻，對方可能在忙） ----
 let humCall=null;
@@ -1731,83 +1727,6 @@ DATA.awayPool.push(
  koro:{STAND_KINAKU:['（看著舉托盤的凶腹袋）後輩在當傢俱。……很適合。','（在托盤凶腹袋前停下）辛苦了。我是前輩，所以不用舉。']}};
  Object.entries(S).forEach(([f,o])=>{DATA.fspec[f]=DATA.fspec[f]||{};Object.entries(o).forEach(([k,v])=>DATA.fspec[f][k]=(DATA.fspec[f][k]||[]).concat(v))})}
 
-// ---- v0.38 人類談新傢俱（DATA.nf）、人類與吉祥物的對話（DATA.hm） ----
-DATA.nf={
- FIRE_1:{gen:['客廳裏……生了一堆營火？……室內可以這樣做嗎？','那堆營火的火，好像不會燙到地板。很神奇。'],id:{
-  nk:['誰在客廳生營火的？……算了，火候不錯，可以拿來烤棉花糖。'],
-  mi:['……營火。……旁邊放了滅火器。……我放的。'],
-  tr:['營火！要不要圍著它跳舞？我可以做一個會發光的面具！'],
-  ry:['……室內營火。……煙往窗口走。……位置選得不錯。']}},
- FIRE_2:{gen:['那個烤爐上的串燒……可以吃嗎？','客廳有串燒的味道。原來是烤爐。'],id:{
-  nk:['這個烤爐的火太大了，串燒外面焦了裏面還是生的。……我來。','翻面的時機要看油滴下去的聲音。……你在聽嗎？算了，你只會吃。'],
-  as:['串燒烤爐呢。……一串大概多少卡路里，有人算過嗎？我算過了。','烤得很香呢。不過，夏樹，你不能吃。'],
-  st:['哇，客廳有烤爐！哥哥家的酒樓都沒有這麼可愛的爐子～']}},
- FIRE_3:{gen:['有被爐！……進去了就出不來了。','被爐裏面好暖……tama醬是不是一直住在裏面？'],id:{
-  yz:['……被爐。……タマ在裏面的時候，被子會動。','……被爐裏面，有一顆圓的。……是タマ。'],
-  ls:['被爐～姐姐最喜歡了～小球，過來姐姐腿上，一起取暖～'],
-  ra:['……被爐。……已經……不想出去了。……沒所謂。'],
-  kg:['被爐的電線有點舊了，我幫你檢查一下吧。……不用客氣，這是應該的。']}},
- DOOR_2:{gen:['你們家的門……是金庫的門嗎？','剛才敲門，手好痛。這門好厚。'],id:{
-  ik:['金庫門……裏面一定收著很有故事的東西吧？……我只是好奇。'],
-  zs:['這扇門的配色太沉悶了。至少貼個鏡子在上面吧。'],
-  iv:['（瞇眼）……這是門？我以為是牆。……規格符合防盜標準，很好。']}},
- DOOR_TAMA:{gen:['門口那個圓圓的牌子，是tama醬吧？','一看門牌就知道是這一家。'],id:{
-  tr:['門牌上的tama醬好可愛！我可以幫你做一個會發光的版本！','那個門牌……下次讓我改裝成會說「他媽」的門鈴吧！'],
-  nn:['門、門上的牌子……是tama醬……我、我差點想敲門跟它打招呼……'],
-  mc:['門牌是tama醬～好想拍照放上網～']}},
- FRAME_3:{gen:['那個畫框……我還以為是電視。','掛著的那個是電視還是畫？……是畫。'],id:{
-  kn:['那、那個畫框……像螢幕一樣……我、我以為在播甚麼……'],
-  tz:['像螢幕一樣的畫框呢。站在前面，好像在等開拍。']}},
- FRAME_4:{gen:['金色的畫框，好氣派。','那幅畫的框比畫還貴吧？'],id:{
-  ik:['這個雕花框……旁邊的名牌是空白的呢。要不要我幫你找一位畫家？價錢好說。'],
-  zs:['金框配這面牆……還可以。只是還可以。','畫框選得不錯。至少比這個房間其他東西有品味。'],
-  ls:['金色的框～很有姐姐年輕時那個家的感覺呢～']}},
- STAND_KINAKU:{gen:['房間裏那個……舉著托盤的袋子，是傢俱嗎？'],id:{
-  yz:['……那個舉托盤的袋子，很穩。……可以放東西。','……袋子舉著托盤。……好像很累。……要換手嗎。'],
-  mi:['……托盤，擦過了。……袋子的帶子，順手綁緊了。']}},
- music:{gen:['樓上好像有音樂聲……是唱片機嗎？','剛才在房間裏聽到一首很奇怪的歌。'],id:{
-  ik:['房間裏有唱片機呢。……有沒有甚麼很有故事的唱片，可以分享給我聽聽？','那台唱片機……保養得很好。如果有不要的唱片，請務必先找我。'],
-  st:['樓上有唱片機？哥哥可以點歌嗎～放一首情歌給賢聽～'],
-  zs:['唱片機的品味不錯。只是放的歌品味很差。']}},
- pc:{gen:['樓上的電腦，畫面一直停在串燒的照片。','房間裏那台電腦……桌面上有一個資料夾叫「侵略報告」。'],id:{
-  kn:['房、房間的電腦……我、我沒有偷看……文件夾裏有我的小說嗎……沒、沒有就好……','那、那台電腦……可、可以借我寫一下稿嗎……'],
-  tr:['樓上的電腦，我可以幫它加一個會轉的散熱扇！還會發光！'],
-  nk:['樓上那台電腦的搜尋紀錄全是串燒。……你到底想侵略甚麼。']}},
- easel:{gen:['房間裏有畫架呢。上面畫的是tama醬吧？','那幅畫……是自畫像嗎？畫得好圓。'],id:{
-  nn:['房、房間裏的畫架……tama醬也會畫畫嗎……我、我可以一起畫嗎……','那、那幅畫……比、比我畫的好……對、對不起，我不是在比較……'],
-  tz:['畫架上那幅畫……畫的人一定很想被人看見呢。……我猜的。'],
-  yz:['……畫架上的畫，是タマ。……タマ很喜歡自己。……很好。']}},
- scope:{gen:['房間裏的望遠鏡，對著窗外呢。','望遠鏡……tama醬是在看星星嗎？'],id:{
-  ry:['……望遠鏡。……對著外面。……視野很好。……位置可以。','……望遠鏡的角度，看得到街口。……不錯的監視點。'],
-  kg:['望遠鏡！晚上一起看星星吧，我認得幾個星座。','望遠鏡的鏡片有點髒呢，我幫你擦一下。'],
-  as:['望遠鏡呢。看得再遠，也不會讓人跑得更快。……我只是說說。']}}};
-// 人類與吉祥物：[人類說的話, 吉祥物的回應]
-DATA.hm={
- nk:{neko:[['（看著貓）……你是誰家的貓？毛掉了一地。','（打了個呵欠）喵。']],kin:[['……你的帶子鬆了。湯漏到地板上了。……過來，我幫你綁。','……綁好了，還是餓。']],koro:[['那隻兔子嘴邊紅紅的是甚麼？……草莓果醬？……好吧。','是果醬。……大概。']]},
- yz:{neko:[['……貓。……（伸手）……來。','（蹭了蹭手）喵～']],kin:[['……你的湯，是甚麼味道的。','……不知道。沒喝過自己。']],koro:[['……兔子。……你的刀，是奶油刀。……很好。','……被看穿了。']]},
- ls:{neko:[['哎呀～小貓咪～過來姐姐這邊～','（被抱得太緊）喵、喵！']],kin:[['你也是小球的朋友嗎～？要不要吃姐姐的蟋蟀脆片～？','……可以吃。（全部吃掉了）']],koro:[['哎呀～這不是殺人兔嗎～姐姐以前有買過你的周邊喔～','……還有人記得我。……謝謝。']]},
- mi:{neko:[['……（拿出一小碟水，放在貓面前）……','喵。（喝了）']],kin:[['……（默默幫凶腹袋把帶子綁好）……','……謝謝。……肚子還是餓。']],koro:[['……刀，收好。……這裏有小孩。','……收好了。（其實沒收）']]},
- tr:{neko:[['小貓！我做了一個會動的逗貓棒，要不要玩？','（撲上去）喵喵喵！']],kin:[['你的帶子我可以改裝成自動綁緊的！要試試嗎？','……可以吃嗎。']],koro:[['哇，殺人兔！我小時候有你的扭蛋！','……扭蛋。……我是扭蛋。']]},
- as:{neko:[['貓呢。……掉毛的量，大概跟夏樹的失誤一樣多。','喵？']],kin:[['你一天吃多少？……這種飲食習慣，不行呢。','……不行嗎。……還是餓。']],koro:[['兔子呢。伸縮自如的體格，很適合當守門員呢。……我只是說說。','……守門員。……可以抹殺球嗎。']]},
- kn:{neko:[['貓、貓……可、可以寫進小說裏嗎……','喵。（版權費是小魚乾）']],kin:[['那、那個袋子……在、在看我……','……你好吃嗎。']],koro:[['殺、殺人兔……我、我小時候看過你的動畫……','……那是第一季。第二季被腰斬了。']]},
- st:{neko:[['小貓咪～過來哥哥這裏～','（看了一眼，走開了）喵。']],kin:[['你餓了？哥哥家酒樓的叉燒包，下次帶給你～','……要十個。']],koro:[['兔仔～你的耳朵好長～跟賢的瀏海一樣長～','……誰是賢。']]},
- tz:{neko:[['這隻貓……其實很在意這個家的人吧。……我猜的。','（尾巴停了一下）……喵。']],kin:[['你啊……其實不是想吃東西，是想被填滿吧。……我說中了？','……聽不懂。……但是餓。']],koro:[['你以前很受歡迎吧。現在也還有人記得你喔。','……（耳朵垂下來）……嗯。']]},
- nn:{neko:[['貓、貓咪……可、可以畫你嗎……','喵。（擺好了姿勢）']],kin:[['你、你的帶子……要、要不要我幫你綁……對、對不起，我多事了……','……要。綁緊一點。']],koro:[['兔、兔子……拿著刀……對、對不起，我不是怕你……','……不用道歉。……我很可怕，沒關係。']]},
- iv:{neko:[['（瞇眼）……這團毛是坐墊嗎。……是貓。','喵。']],kin:[['（瞇眼）……袋子？……放在這裏的失物？要登記。','……不是失物。是凶腹袋。']],koro:[['（瞇眼）……兔子。手上的是……刀？校規禁止攜帶刀具。','……這裏不是學校。']]},
- kg:{neko:[['小貓，口渴嗎？我去倒水給你。','喵～（今天的人類很好）']],kin:[['帶子鬆了呢，我幫你重新綁一個漂亮的結。','……（被綁成了蝴蝶結）……好看嗎。']],koro:[['那把刀很危險，要不要我幫你保管？我會好好收著的。','……你是好人。……抹殺清單上劃掉你了。']]},
- ik:{neko:[['這隻貓……項圈的款式很少見呢。有甚麼故事嗎？','喵。（沒有故事）']],kin:[['凶腹袋……初版的造型呢。你知道你現在的收藏價值嗎？','……可以換吃的嗎。']],koro:[['殺人兔……初期的周邊現在很難找呢。……你本人，有在出售簽名嗎？','……簽名要收果醬。']]},
- zs:{neko:[['這隻貓的毛色，配這個沙發不行。坐到窗邊去。','（沒理她）喵。']],kin:[['你這身湯汁……顏色倒是很適合秋冬的唇色。','……可以吃嗎。']],koro:[['嘴邊的紅色，太濃了。過來，我幫你修一下。','……那是果醬。']]},
- ry:{neko:[['……貓。……（蹲下，伸出手背）……','（嗅了嗅）……喵。']],kin:[['……你在看哪裏。……我不能吃。','……知道了。……可惜。']],koro:[['……刀拿得不穩。……握這裏。','……謝謝。……你很危險。']]},
- ra:{neko:[['……貓。……也沒所謂。','（在他腳邊躺下）喵。']],kin:[['……你也很累嗎。……已經……沒所謂了。','……不累。餓。']],koro:[['……殺人兔……要抹殺的話……先排隊吧……沒所謂……','……（第一次被人這樣說）……']]},
- mc:{neko:[['小貓咪～看看我嘛～看我這邊～','（轉過身去）喵。']],kin:[['凶腹袋好可愛～！可以咬我一口嗎～？','……可以嗎。（張口）']],koro:[['殺人兔～！我超喜歡你的！可以拍合照嗎～？','……（伸長身體擺姿勢）抹殺。']]}};
-// 沒有專屬對話時：{m} 為吉祥物名字
-DATA.hmGen=[['（看著{m}）……這是……tama醬的朋友？','{r}'],['（對{m}揮揮手）你好啊。','{r}']];
-DATA.hmR={neko:['喵。','（尾巴晃了一下）喵～'],kin:['……你好。……餓。','……（盯著你手上的東西）'],koro:['……人類。……今天先不抹殺。','……你好。我是殺人兔。']};
-
-function nfLine(id){const K=[];if(slotShown('warm'))K.push(slotModel('warm'));if(slotModel('door')!=='DOOR_1')K.push(slotModel('door'));if(slotShown('frame')&&/FRAME_[34]/.test(slotModel('frame')))K.push(slotModel('frame'));if(slotModel('stand')==='STAND_KINAKU')K.push('STAND_KINAKU');['music','pc','easel','scope'].forEach(k=>{if(slotShown(k))K.push(k)});
- const C=K.filter(k=>DATA.nf[k]);if(!C.length)return null;const M=DATA.nf[pick(C)];return pick(M.id[id]&&Math.random()<.7?M.id[id]:M.gen)}
-function hmPick(hid){if(!vis)return null;const m=vis.id,H=DATA.hm[hid];if(H&&H[m])return pick(H[m]);const g=pick(DATA.hmGen);return [g[0].replace('{m}',FR(m).name),pick(DATA.hmR[m]||['……'])]}
-function hmSay(hid,which){const x=hmPick(hid);if(!x)return 0;nbub(which,x[0],1);setTimeout(()=>{if(vis){bub(x[1],1);setMas('h',1800)}},2400);return 1}
 const ownModel=(k,id)=>{const S=DATA.fm[k];return S.ms[0][0]===id?(S.fixed||!!st.inv[S.item]):!!st.inv['m_'+id]};
 const slotModel=k=>{const m=st.fm[k];return m&&ownModel(k,m)?m:DATA.fm[k].ms[0][0]};
 const slotShown=k=>{const S=DATA.fm[k];return S.fixed||(st.inv[S.item]&&st.furn.includes(S.item))};
@@ -1919,7 +1838,7 @@ function play(id){if(st.sl.on)return toast('它在睡覺');if(st.ill)return sick
  if(resolve('play')){st.s.happy+=8;st.coins+=2;say('askdone')}playToy=id;go('ball','play',8000);render();save()}
 const BATHS=()=>[{id:'sponge',n:'海綿',e:'🧽',cd:[15,4,1],d:'普通地洗乾淨。免費，但有冷卻。'},...DATA.items.filter(i=>i.t==='bath'&&st.inv[i.id])];
 function openBath(){if(st.sl.on)return toast('它在睡覺');show(GH('洗澡',0,'bubble','sky')+`<p class="hint" style="margin:0 0 8px">選一樣道具幫它洗。現在清潔 ${Math.round(st.s.hyg)}</p>`+BATHS().map(i=>`<div class="card row"><div><span class="fimg">${i.e}</span><div><b>${i.n}</b>${i.cons?`（×${st.inv[i.id]}）`:''}<br><small>${i.d||''}</small></div></div>${cdLeft(i)>0?`<small>還要 ${Math.ceil(cdLeft(i)/6e4)} 分</small>`:`<button data-bath="${i.id}">洗</button>`}</div>`).join('')+`<p class="hint">更多洗澡道具在「出門 → 便利店」。</p>`)}
-function bubbles(n){if(st.view!==st.rm)return;const room=$('#room');for(let i=0;i<n;i++){const b=document.createElement('span'),z=R(8,22);b.className='bbl';b.style.cssText=`left:${st.x+R(-11,11)}%;top:${st.y-R(4,22)}%;width:${z}px;height:${z}px;--dx:${R(-24,24).toFixed(0)}px;--t:${R(1.8,3.2).toFixed(2)}s;animation-delay:${R(0,1.4).toFixed(2)}s`;room.appendChild(b);setTimeout(()=>b.remove(),4800)}}
+function bubbles(n){const room=$('#room');for(let i=0;i<n;i++){const b=document.createElement('span'),z=R(8,22);b.className='bbl';b.style.cssText=`left:${st.x+R(-11,11)}%;top:${st.y-R(4,22)}%;width:${z}px;height:${z}px;--dx:${R(-24,24).toFixed(0)}px;--t:${R(1.8,3.2).toFixed(2)}s;animation-delay:${R(0,1.4).toFixed(2)}s`;room.appendChild(b);setTimeout(()=>b.remove(),4800)}}
 function bathe(id){if(st.sl.on)return toast('它在睡覺');if(st.s.hyg>92)return toast('它已經很乾淨了');const it=IT(id);if(id==='sponge'){const b=BATHS()[0];if(cdLeft(b)>0)return toast(`海綿冷卻中，還要 ${Math.ceil(cdLeft(b)/6e4)} 分鐘`);st.cd.sponge=now()}if(it&&it.cons){if(!st.inv[id])return;st.inv[id]--}close();
  st.s.hyg+=40;st.s.happy-=2;st.s.fr+=1;if(it&&it.fx)applyFx(it.fx);fix();react('joy');vsay(pick(DATA.v[id]||DATA.v.sponge));bubbles(it&&it.cons?26:14);shy=now()+2000;rxHit('bath');render();save()}
 // ---- 裝修 ----
@@ -2214,7 +2133,7 @@ function render(){const s=st.s,t=now();mood=calcMood();{const ch=stStates().map(
  {const d=new Date(t),z=n=>String(n).padStart(2,'0');$('#clk').innerHTML=`${ICON('clock')}第${days()}天 ${z(d.getHours())}:${z(d.getMinutes())}`}$('#coin').innerHTML=coinT();
  $('#night').style.opacity=isNight()?.45:0;$('#room').classList.toggle('night-on',isNight());{const f=festToday(),fk=f?FESTK(f[3]):SEASK();document.querySelectorAll('.fest').forEach(e=>{if(e.dataset.f===fk)return;e.dataset.f=fk;const sv=fk&&DATA.festSvg[fk];e.innerHTML=sv?sv[e.classList.contains('wfest')?0:1]:''})}$('#away').style.display=advAnim?'flex':'none';
  {const b=$('#tama .bub');b.classList.toggle('bl',st.x<24);b.classList.toggle('br',st.x>76);const fb=$('#fr .bub'),fx=parseFloat($('#fr').style.left)||50;fb.classList.toggle('bl',fx<24);fb.classList.toggle('br',fx>76)}$('#tama').classList.toggle('slide',now()<slideT);
- const T=$('#tama');T.style.display=advAnim||st.rm!==st.view?'none':'';if(vis)$('#fr').style.visibility=st.view===(vis.rm||'bed')?'':'hidden';document.querySelectorAll('.toyfly,.bbl').forEach(e=>e.style.visibility=st.view===st.rm?'':'hidden');$('#room').classList.toggle('dancing',st.act==='disco'&&st.rm==='bed'&&st.view==='bed');rmswDraw();famDraw();{const vh=st.view===st.rm?'':'hidden';document.querySelectorAll('#room .toyfly,#room .bbl,#room .spark').forEach(e=>e.style.visibility=vh)}$('#room').classList.toggle('playing',st.act==='play');T.style.left=st.x+'%';T.style.top=st.y+'%';if(now()<(st.blush||0))T.dataset.blush=1;else delete T.dataset.blush;T.style.zIndex=(T.querySelector('.bub')&&T.querySelector('.bub').classList.contains('on'))?300:tamaZ();
+ const T=$('#tama');T.style.display=advAnim||st.rm!==st.view?'none':'';if(vis)$('#fr').style.visibility=st.view===(vis.rm||'bed')?'':'hidden';$('#room').classList.toggle('dancing',st.act==='disco'&&st.rm==='bed'&&st.view==='bed');rmswDraw();famDraw();{const vh=st.view===st.rm?'':'hidden';document.querySelectorAll('#room .toyfly,#room .bbl,#room .spark').forEach(e=>e.style.visibility=vh)}$('#room').classList.toggle('playing',st.act==='play');T.style.left=st.x+'%';T.style.top=st.y+'%';if(now()<(st.blush||0))T.dataset.blush=1;else delete T.dataset.blush;T.style.zIndex=(T.querySelector('.bub')&&T.querySelector('.bub').classList.contains('on'))?300:tamaZ();
  const fl='',k=mood+st.act+fl+(st.req?'q':'')+(st.ill?'s':'');
  if(k!==key){key=k;T.className=`sp a-${st.act}${st.req?' ask':''}${st.ill?' sick':''}${fl}`}
  
