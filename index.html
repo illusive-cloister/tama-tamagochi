@@ -300,7 +300,7 @@ button.mini{min-height:0;padding:5px 12px;font-size:12.5px;margin-top:8px}
 <div id="app">
   <div class="egg">
   <div class="charm" aria-hidden="true"><span class="ring"></span><svg class='bow' viewBox='0 0 92 34'><path d='M46 17C36 2 12 2 12 15c0 12 24 14 34 2z'/><path d='M46 17C56 2 80 2 80 15c0 12-24 14-34 2z'/><path d='M42 20l-8 14 7-2 3 3 2-14zM50 20l8 14-7-2-3 3-2-14z'/><circle cx='46' cy='17' r='6'/><ellipse class='hl' cx='24' cy='10' rx='6' ry='2.5'/><ellipse class='hl' cx='68' cy='10' rx='6' ry='2.5'/></svg></div>
-  <div class="screen"><div class="lcd"><h1 class="brand">他媽他媽哥池<i>v0.45</i></h1><span class="chip" id="clk"></span><span class="chip" id="coin"></span></div><div id="mapv" hidden></div><div id="dockv" hidden></div><div id="room">
+  <div class="screen"><div class="lcd"><h1 class="brand">他媽他媽哥池<i>v0.46</i></h1><span class="chip" id="clk"></span><span class="chip" id="coin"></span></div><div id="mapv" hidden></div><div id="dockv" hidden></div><div id="room">
    <div class="floor"></div>
    <div class="f" id="ball" style="left:54%;top:88%;font-size:20px;z-index:88"><span></span></div>
    <div class="sp" id="fr" hidden><div class="bub"></div><div class="in"></div></div>
@@ -425,7 +425,8 @@ menus:{
  home:[{k:'feed',i:'rice',t:'餵食',lv:1,c:'--butter'},{k:'pat',i:'hand',t:'摸頭',lv:1,c:'--pink'},{k:'play',i:'ball',t:'玩耍',lv:2,c:'--mint'},{k:'bathe',i:'bubble',t:'洗澡',lv:2,c:'--blue'},{k:'sleep',i:'moon',t:'睡覺',lv:1,c:'--lav'},{k:'games',i:'game',t:'小遊戲',lv:4,c:'--peach'},{k:'deco',i:'brush',t:'裝修',lv:3,c:'--pink'},{k:'mail',i:'mail',t:'信箱',lv:1,c:'--butter'}],
  out:[{k:'food',i:'shop',t:'便利店',lv:3,c:'--butter',d:'食物・洗澡・收藏'},{k:'goods',i:'gift',t:'雜貨店',lv:3,c:'--pink',d:'玩具・家具・牆紙'},{k:'clinic',i:'plus',t:'診所',lv:3,c:'--mint',d:'看醫生'},{k:'adv',i:'star',t:'大冒險',lv:4,c:'--blue',d:'即時出發'}],
  book:[{k:'records',i:'book',t:'回憶',lv:1,c:'--pink'},{k:'awayh',i:'clock',t:'你不在時',lv:1,c:'--blue'},{k:'friends',i:'paw',t:'朋友',lv:3,c:'--butter'},{k:'lvinfo',i:'heart',t:'親密度',lv:1,c:'--lav'},{k:'save',i:'disk',t:'存檔',lv:1,c:'--mint'},{k:'upd',i:'note',t:'更新',lv:1,c:'--peach'}]},
-upd:[{v:'0.45',items:["食物圖換成新畫的版本，便利店新增十種食物：蘋果、橙、薯條、漢堡包、章魚燒、咖喱魚蛋、燒賣、思樂冰、珍珠奶茶，還有年糕福袋（真貨）。", "在特定的人或吉祥物面前吃東西會有特別的對話，例如在ルシナ面前吃昆蟲食品或殺人兔棉花糖、在コロサギ面前吃殺人兔棉花糖、在凶腹袋面前吃年糕福袋。", "接串燒的食材和炸彈換成畫的圖：肉、菇和蔥。", "上一版新增的動作圖放大了，和家裏平常的tama醬一樣大。和書架互動時，tama醬會戴上眼鏡看書。", "小遊戲開始之後，遊戲畫面會直接顯示在屏幕裏；玩的時候家裏的tama醬會暫停活動，不會再像有分身一樣在房間裏走來走去。", "吹泡泡時，泡泡棒會跟着tama醬一起移動，不會再停在半空。", "釣具店休息時改為「無人看店」：還是可以進去看魚類圖鑑和雜物圖鑑，但不能買東西。", "tama醬吃完燒賣之後望着窗外很久。它說沒甚麼，只是覺得今天的雲很像一個人。"]},
+upd:[{v:'0.46',items:["修正：體力增加時，提示會顯示「體力 +96」之類很大的數字（其實沒有加這麼多）。", "新增七組雙人對話：ルシナ和柚、夏樹和太郎、夏樹和青星、夏樹和南、太郎和賢、青星和智、ルシナ和太郎；這些組合也會一起來客廳。", "客廳有兩個人的時候，tama醬求互動時會站到最前面，不會再被夾在兩人中間點不到。", "河邊釣魚的冷卻由二十分鐘縮短為五分鐘。", "性格修正：以前性格數值接近中間時，會一律當成「動黏奇直」，所以大家都變成陽光導遊；現在每隻tama醬有自己的天生傾向，性格每天也會自然地晃動一點。摸頭對「黏人」和「坦率」的影響減少；看電視、躺沙發、烤火會變懶，自己看窗外、畫畫、研究地球儀會變獨立。", "讓心情變差的小事再多十二種（例如惡夢、施工噪音、天冷天熱、被蜘蛛嚇到、滑倒），而且扣得多一點、發生得頻密一點。吃完咖喱魚蛋、燒賣、思樂冰之後，那種神祕的感覺會讓心情變差。連續戳tama醬太多次，它會生氣。", "雜貨店新增花紋牆紙和地板：障子牆紙、青海波牆紙、榻榻米、黑白格地板，還有黃色辦公室牆紙和潮濕的舊地毯。", "tama醬在黃色牆紙前轉了三圈，回到了原來的位置。它說這不可能，因為它是一直向前走的。"]},
+{v:'0.45',items:["食物圖換成新畫的版本，便利店新增十種食物：蘋果、橙、薯條、漢堡包、章魚燒、咖喱魚蛋、燒賣、思樂冰、珍珠奶茶，還有年糕福袋（真貨）。", "在特定的人或吉祥物面前吃東西會有特別的對話，例如在ルシナ面前吃昆蟲食品或殺人兔棉花糖、在コロサギ面前吃殺人兔棉花糖、在凶腹袋面前吃年糕福袋。", "接串燒的食材和炸彈換成畫的圖：肉、菇和蔥。", "上一版新增的動作圖放大了，和家裏平常的tama醬一樣大。和書架互動時，tama醬會戴上眼鏡看書。", "小遊戲開始之後，遊戲畫面會直接顯示在屏幕裏；玩的時候家裏的tama醬會暫停活動，不會再像有分身一樣在房間裏走來走去。", "吹泡泡時，泡泡棒會跟着tama醬一起移動，不會再停在半空。", "釣具店休息時改為「無人看店」：還是可以進去看魚類圖鑑和雜物圖鑑，但不能買東西。", "tama醬吃完燒賣之後望着窗外很久。它說沒甚麼，只是覺得今天的雲很像一個人。"]},
 {v:'0.44',items:["tama醬多了很多新的動作圖：看電視、躺沙發、烤火、聽唱片和彈琴、畫畫、跳Disco、看魚缸和窗外時的背影、研究地球儀、介紹客人；玩球、紙飛機、玩具槍和奇怪的舊手機時也有專屬的樣子。在家裏用滑的走路、去冰球場時會溜冰，去圖書館會戴上眼鏡看書；釣魚時用釣竿和用念力各有一套姿勢。", "猜拳重做：你和tama醬的手都用圖畫顯示，tama醬會先擺好架式再出拳，贏了、輸了都有不同的表情。", "記憶配對的高難度版改用差異比較大的表情，比較認得出來。接串燒的圖也換成新畫的版本。", "「飽足」改名為「體力」。", "狀態條改了：不再飄出數字。吃東西、玩耍、洗澡、摸頭、小遊戲這些互動完成之後，數值條才會像水一樣慢慢流到新的數值；增加時前方會先亮起淡色的目標位置，減少時被扣掉的部分會慢慢流走，數字也會跟著跳動。", "修正：打電話給望月太郎、生駒青星、本鄉賢、白藤透時，只會彈出一個空白提示，叫不來。另外檢查了所有可以打電話的人，其他人沒有這個問題。", "讓心情變差的小事多了（現在有二十種），而且不再彈出提示：tama醬會自己說出來，配上一點小動作和頭上的小圖示，例如撞到床腳會縮成一團、被影子嚇到會跳起來、被觸手絆倒會扁在地上、想念母星會垂下來。只會在你看著它的時候發生。", "發現新家具繞著轉三圈、展示玩具、偷偷推飯碗、哼一聲別過頭這些小事，也改成由tama醬自己表演，不再彈出提示。", "tama醬看著狀態條流來流去，問裏面裝的是不是串燒汁。"]},
 {v:'0.43',items:["體力併入飽足：狀態只剩飽足、心情、清潔、健康，飽足同時代表體力，吃東西和睡覺都會補回來，玩耍、小遊戲和出門會用掉。親密度那一欄拉闊成一整行。", "tama醬睡得少一點了：只有凌晨（零時到六時）比較容易去睡，而且最多睡到早上六點或四小時；白天睡飽了會自己起床。「互動 → 睡覺」現在除了剛睡醒和吃得很飽的時候，隨時都可以讓它睡一下，順便補飽足。", "寵物床：tama醬會睡在床裏面，不會再躲到床底下。", "數值變化時，狀態欄會飄出「+5」「-3」之類的數字。", "心情不會那麼容易一直全滿：心情下降得快一點，太久沒理它會下降得更快，也加了一些會讓它不高興的小事。", "性格平衡：摸頭、玩耍和小遊戲對性格的影響減半，睡得很久會稍微變懶，不會再大家都養成「陽光導遊」。", "夏樹有自己的生活了：平日下午四點後、假日中午十二點後才會上來，有時整天跟球隊去集訓；打電話找他時也會說明。", "修正：兩位客人會走到彼此重疊的位置；tama醬睡覺時客人不會再定住不動。", "上門組合放寬：太郎和青星、賢和智、竜馬和透都可以兩人一起來，不用夏樹或志津香在場；新增青星和太郎、透和竜馬的雙人對話。", "診所改成全天開放：平日早上九點到晚上七點是Lexell；晚上和星期日由スボシ代班，只處理急症（可以看病和開處方，但不做健康檢查）。", "家具店的分類合併：小櫃子、魚缸、唱片機和電腦合成「小櫃子」一區，鋼琴、畫架和望遠鏡合成「角落」一區。", "手機版商店改為一欄排列，商品說明不會再擠在中間。", "冰球不再在店裏賣，改為去冰球場時有機會撿到。", "怪電話、攝影機、玩具槍和Disco球加了新台詞。", "tama醬拿著玩具槍去寬頻公司，結果只是被請喝了一杯水。"]},
 {v:'0.42',items:["修正：ルシナ和マチ的雙人對話。ルシナ其實很討厭マチ，現在她只會冷淡地避開；マチ也改成不請自來地跟著ルシナ。", "雜貨店商品說明改為置中。", "店員說話時，立繪不會再因為對話框的行數而上下移動；對話框改為疊在畫面底部。", "新手教學：朋友手帳的介紹移到 Lv.3（和朋友手帳開放的時間一致）；「上一步」和「下一步」按鈕固定在同一位置。", "手機版：彈出視窗的高度改為配合瀏覽器實際可見的範圍，上方的關閉鍵也會固定在頂部，不會再被網址欄擋住。", "狀態欄的「陪著誰」只寫名字（例如「陪著夏樹」）。", "新版本提示：放在網站上時，遊戲每隔約十分鐘（以及切回分頁時）會檢查有沒有新版本，有的話畫面上方會出現「點這裏重新載入」的按鈕。", "マチ說她沒有被趕走，只是被安排坐到比較遠的位子。"]},
@@ -1063,6 +1064,22 @@ DATA.items.push(
  {id:'slurpee',t:'food',n:'思樂冰',p:6,e:'',im:'SLUPREE',h:8,j:8,lv:5,d:'顏色很鮮豔的冰沙。喝太快會頭痛。'},
  {id:'tapioca',t:'food',n:'珍珠奶茶',p:8,e:'',im:'TAPIOCA_MILKTEA',h:15,j:9,lv:5,d:'珍珠會從吸管衝上來。'},
  {id:'kinchaku',t:'food',n:'年糕福袋（真貨）',p:7,e:'',im:'REAL_KIINCHAKU',h:30,j:5,lv:5,d:'關東煮裏的豆腐皮福袋，裏面包着年糕。帶子綁得很好，一點都不會漏。'});
+// ---- v0.46 新牆紙、地板（e 是底色，也是存檔裏記住的值；花紋在 WPAT） ----
+DATA.items.push(
+ {id:'w4',t:'wall',n:'障子牆紙',p:18,e:'#f6efdc',lv:4,d:'和風。木格子和米白色的紙，好想戳一個洞。'},
+ {id:'w5',t:'wall',n:'青海波牆紙',p:20,e:'#dfe8ef',lv:5,d:'和風。一層一層的波浪，看久了有點暈船。'},
+ {id:'w6',t:'wall',n:'黃色辦公室牆紙',p:25,e:'#d8c87c',lv:6,d:'單調的黃色，好像一直聽到日光燈嗡嗡響。走來走去都是同一個房間。'},
+ {id:'f3',t:'floor',n:'榻榻米',p:18,e:'#cfc283',lv:4,d:'和風。坐下去會發出很好聽的聲音。'},
+ {id:'f4',t:'floor',n:'潮濕的舊地毯',p:22,e:'#b8a65c',lv:6,d:'聞起來有點霉味。踩上去是濕的。……為甚麼是濕的？'},
+ {id:'f5',t:'floor',n:'黑白格地板',p:16,e:'#eeeeee',lv:5,d:'像舊式餐廳的地板。很適合跳舞。'});
+const WPAT={
+ '#f6efdc':{i:'linear-gradient(90deg,rgba(150,110,70,.45) 0 3px,transparent 3px),linear-gradient(0deg,rgba(150,110,70,.45) 0 3px,transparent 3px),linear-gradient(180deg,rgba(255,255,255,.35),transparent 70%)',z:'36px 48px,36px 48px,auto'},
+ '#dfe8ef':{i:'radial-gradient(circle at 50% 100%,transparent 0 22%,rgba(80,115,160,.32) 23% 28%,transparent 29% 44%,rgba(80,115,160,.32) 45% 50%,transparent 51% 66%,rgba(80,115,160,.32) 67% 72%,transparent 73%),radial-gradient(circle at 50% 100%,transparent 0 22%,rgba(80,115,160,.32) 23% 28%,transparent 29% 44%,rgba(80,115,160,.32) 45% 50%,transparent 51% 66%,rgba(80,115,160,.32) 67% 72%,transparent 73%)',z:'40px 20px,40px 20px'},
+ '#d8c87c':{i:'repeating-linear-gradient(90deg,rgba(255,255,240,.16) 0 7px,transparent 7px 16px),radial-gradient(ellipse 30% 22% at 22% 78%,rgba(120,100,30,.22),transparent),radial-gradient(ellipse 18% 14% at 80% 30%,rgba(120,100,30,.16),transparent),linear-gradient(180deg,rgba(255,255,220,.25),transparent 30%)',z:'auto'},
+ '#cfc283':{i:'linear-gradient(90deg,rgba(70,90,40,.5) 0 3px,transparent 3px),linear-gradient(0deg,rgba(70,90,40,.35) 0 2px,transparent 2px),repeating-linear-gradient(0deg,rgba(255,255,255,.14) 0 2px,transparent 2px 5px)',z:'64px 100%,100% 50%,auto'},
+ '#b8a65c':{i:'radial-gradient(rgba(80,70,20,.28) 1px,transparent 1.6px),radial-gradient(rgba(255,255,220,.18) 1px,transparent 1.6px),radial-gradient(ellipse 40% 30% at 65% 45%,rgba(90,80,30,.28),transparent)',z:'7px 7px,11px 11px,auto'},
+ '#eeeeee':{i:'conic-gradient(#3b3a46 25%,transparent 0 50%,#3b3a46 0 75%,transparent 0)',z:'32px 32px'}};
+const SWP=e=>WPAT[e]?`background-image:${WPAT[e].i};background-size:${WPAT[e].z.replace(/\d+px/g,m=>Math.max(5,Math.round(parseInt(m)/2.5))+'px')}`:'';
 function sanitize(r){const d=def();if(!r||typeof r!=='object'||Array.isArray(r))return d;const T=now(),ts=t=>num(t,0,T+864e5,T),t0=t=>num(t,0,T+864e5,0),o=k=>r[k]&&typeof r[k]==='object'&&!Array.isArray(r[k])?r[k]:{};
  for(const k in d.s)d.s[k]=num(o('s')[k],0,k==='fr'?1e6:100,d.s[k]);
  for(const k in d.p)d.p[k]=num(o('p')[k],0,40,0);
@@ -1283,7 +1300,7 @@ const SIG={
 function nnHas(i){return ((st.c.nnb||0)>>i)&1}
 function nnCount(){return DATA.nnSub.reduce((a,_,i)=>a+nnHas(i),0)}
 function nnCond(i,w){const yzIn=famS&&(famS.id==='yz'||(famS.g&&famS.g.id==='yz'));return [()=>!!st.sl.on,()=>w==='stage',()=>!!vis,()=>w!=='stage'&&!!yzIn,()=>isNight(),()=>st.s.hunger>=88,()=>!!festToday()][i]()}
-const RWN={hunger:'體力',happy:'心情',energy:'體力',hyg:'清潔',health:'健康',fr:'親密度'};
+const RWN={hunger:'體力',happy:'心情',hyg:'清潔',health:'健康',fr:'親密度'};
 function rwSnap(){return{s:{...st.s},c:st.coins,inv:{...st.inv}}}
 function rwToast(p,who){fix();const L=[];for(const k in RWN){const d=Math.round((st.s[k]||0)-(p.s[k]||0));if(d)L.push(`${RWN[k]} ${d>0?'+':''}${d}`)}const dc=st.coins-p.c;if(dc)L.push(`金幣 ${dc>0?'+':''}${dc}`);for(const id in st.inv){const a=+st.inv[id]||0,b=+p.inv[id]||0;if(a>b&&IT(id))L.push(`${IT(id).n}${a-b>1?' ×'+(a-b):''}`)}if(L.length)setTimeout(()=>toast(`${who?who+'：':''}${L.join('、')}`),1600)}
 function colGift(id){const c=DATA.items.find(i=>i.gift===id);if(!c||st.inv[c.id]||Math.random()>.35)return;st.inv[c.id]=1;addLog(`${NPCN(id)}送了tama醬「${c.n}」。`);alb(`${NPCN(id)}送了「${c.n}」給tama醬。`);setTimeout(()=>toast(`${NPCN(id)}送了你「${c.n}」（收藏品：${cfTxt(c.cf)}）`),3600);save()}
@@ -1448,7 +1465,10 @@ setInterval(()=>{if(!vis||document.hidden||!BIN.mas)return;const im=document.que
 function QP(q){const z=x=>Math.max(0,x||0)*.8;return{lively:z(q.e),lazy:z(-q.e),greedy:z(-q.c),clingy:z(q.n),curious:z(q.c),tsun:z(q.t)}}
 const TAXQ={lively:['e',1],lazy:['e',-1],greedy:['c',-1],curious:['c',1],clingy:['n',1],tsun:['t',1]};
 function pq(k,v){if(!st.q)st.q={e:0,n:0,c:0,t:0};const o=st.q[k]||0;st.q[k]=Math.max(-50,Math.min(50,o+v));st.p=QP(st.q);if(st.q[k]!==o)st.qd={k,s:v>0?1:-1,t:now()}}
-function qKey(){const cur=st.qk||'';return ['e','n','c','t'].map((k,i)=>{const P=DATA.plet[k],v=st.q[k]||0,c=cur[i];if(v>5)return P[0];if(v<-5)return P[1];return c&&P.includes(c)?c:(k==='t'?P[1]:P[0])}).join('')}
+function qSeed(i){let x=Math.imul(Math.floor((st.born||0)/1000)|0,-1640531535)>>>0;x^=x>>>15;x=Math.imul(x,-2048144789)>>>0;x^=x>>>13;return (x>>>(i*5+3))&1}
+function qDrift(){['e','n','c','t'].forEach(k=>{st.q[k]=Math.max(-50,Math.min(50,(st.q[k]||0)*.85+R(-2.5,2.5)))});st.p=QP(st.q)}
+function qKey(){const cur=st.qk||'';return ['e','n','c','t'].map((k,i)=>{const P=DATA.plet[k],v=st.q[k]||0,c=cur[i];if(v>2)return P[0];if(v<-2)return P[1];return c&&P.includes(c)?c:P[qSeed(i)]}).join('')}
+function qKey0(){const cur=st.qk||'';return ['e','n','c','t'].map((k,i)=>{const P=DATA.plet[k],v=st.q[k]||0,c=cur[i];if(v>5)return P[0];if(v<-5)return P[1];return c&&P.includes(c)?c:(k==='t'?P[1]:P[0])}).join('')}
 const PT=()=>DATA.ptype[st.qk||qKey()];
 let qLone=0;
 // ---- 性格 ----
@@ -1527,7 +1547,7 @@ function cure(){const I=ILL[st.ill.id],s=st.s;st.ill=null;s.health=clamp(s.healt
 const FURNS=()=>st.furn.map(IT).filter(Boolean);
 const REQ={ask:'pat',show:'show',invite:'play',intro:'intro'};
 function go(spot,act,dur,room){if(mapMode)return;{const tr=room||(['seek','ask','show'].includes(act)?st.view:ACTROOM[act]);if(tr&&tr!==st.rm&&!st.sl.on){const ex=RMEX[st.rm];st.pend={room:tr,spot,act,dur};st.x=ex[0];st.y=ex[1];st.act='walk';st.until=now()+2600;nx=null;last2=act;return}}st.pend=null;const p=spot==='rand'?[R(14,86),R(74,95)]:Array.isArray(spot)?spot:spotPt(spot);st.x=p[0];st.y=p[1];st.act='walk';st.until=now()+2600;nx={a:act,d:dur};last2=act;
- const T={play:'lively',sit:'lazy',daze:'lazy',curious:'curious',hungry:'greedy',seek:'clingy',ask:'clingy',show:'lively',invite:'lively'}[act];if(T)pq(TAXQ[T][0],TAXQ[T][1]*.3)}
+ const T={play:'lively',sit:'lazy',daze:'lazy',tv:'lazy',couch:'lazy',warm:'lazy',lie:'lazy',curious:'curious',hungry:'greedy',seek:'clingy',ask:'clingy',show:'lively',invite:'lively'}[act];if(T)pq(TAXQ[T][0],TAXQ[T][1]*.3);if(['win','scope','pc','paint','music','globe','watch','tv'].includes(act))pq('n',-.2)}
 function choose(){const s=st.s,p=st.p,t=now(),k=x=>1+x*.04,n=isNight(),w={},ill=!!st.ill;
  w.walk=3*k(p.lively)*(s.happy<30?.4:1)*(ill?.3:1);w.sit=2*k(p.lazy)*(s.energy<40?2:1)*(ill?3:1);
  w.play=ill?0:2*k(p.lively)*(s.energy>30?1:.1);w.curious=1.5*k(p.curious)*(ill?.3:1);w.daze=1.2*k(p.lazy)*(ill?2:1);
@@ -1602,17 +1622,19 @@ const fx={
  strokePat(){if(st.sl.on)return toast('它在睡覺，輕一點');st.lastTouch=now();
   if(resolve('pat')){st.c.pat++;st.s.fr+=5;st.s.happy+=10;say('askdone');rxHit('pat');return}
   const g=patGate();if(g==='cd')return;
-  if(g==='many'){st.s.happy-=2;pq('t',.5);say('patmany');shy=now()+2500;return}
-  st.c.pat++;pq('n',.2);rxHit('pat');
+  if(g==='many'){st.s.happy-=4;pq('t',.5);say('patmany');shy=now()+2500;return}
+  st.c.pat++;pq('n',.12);rxHit('pat');
   if(st.s.fr<40&&Math.random()<.5){pq('t',.5);say('tsun');shy=now()+2500}
-  else{st.s.fr+=2;st.s.happy+=6;say('pat');pq('t',-.15);if(Math.random()<.2&&PT())setTimeout(()=>line(pick(PT().say)),1700);if(Math.random()<.3)shy=now()+2500}},
+  else{st.s.fr+=2;st.s.happy+=6;say('pat');pq('t',-.08);if(Math.random()<.2&&PT())setTimeout(()=>line(pick(PT().say)),1700);if(Math.random()<.3)shy=now()+2500}},
  play:()=>openPlay(),bathe:()=>openBath(),
  sleep(){if(st.sl.on)return wakeUp(true);if(st.act==='walk'&&nx&&nx.a==='sleep'){nx=null;st.act='idle';st.until=now()+1000;return toast('取消睡覺')}
   if(now()-wokeAt<6e5)return toast('它剛睡醒，還不想睡');if(st.s.energy>97)return toast('它吃得飽飽、精神很好，還不想睡');go('bed','sleep',0);bub('他媽……\n（翻譯：要睡了……串燒……明天見……）')},
  games:()=>openGames(),deco:()=>openDeco(st.view),mail:()=>openMail(),park:()=>outing('park'),library:()=>outing('library'),aquarium:()=>outing('aquarium'),rink:()=>outing('rink'),school:()=>openSchool(),fishing:()=>openFish(),tackle:()=>openTackle(),food:()=>openShop('food'),goods:()=>openShop('goods'),clinic:()=>openClinic(),adv:()=>openAdv(),
  records:()=>openRec(),awayh:()=>openAwayH(),friends:()=>openFriends('mas'),lvinfo:()=>openLv(),save:()=>openSave(),upd:()=>showUpd()};
 const INROOM=['pat','sleep'];let playToy=null;
-function touch(){const t=now();st.lastTouch=t;if(advAnim)return;boing();
+let pokeT=[],pokeMad=0;
+function pokeSpam(t){pokeT=pokeT.filter(x=>t-x<1e4);pokeT.push(t);if(pokeT.length<5||t<pokeMad)return false;pokeT=[];pokeMad=t+3e4;st.s.happy-=6;pq('t',.4);fix();tamaEv({sy:pick([['他媽！！（整顆鼓起來）','戳太多了！我不是按鈕！'],['他媽……（背對你）','再戳我就要收費了。一戳一串串燒。'],['他媽！（彈開）','觸手要被戳扁了！']]),an:'shake',fx:'anger',rx:'sulk'});addLog('tama醬被戳太多次，生氣了。');render();save();return true}
+function touch(){const t=now();if(!st.sl.on&&!st.req&&!advAnim&&pokeSpam(t)){st.lastTouch=t;return}st.lastTouch=t;if(advAnim)return;boing();
  if(st.sl.on){wakeUp(true);surp=t+1800;return}
  if(st.req&&st.req.t==='pat'){toast('它想要你在頭上左右摸一摸');boing()}
  else if(resolve('intro'))doIntro();
@@ -1640,7 +1662,7 @@ var negNext=0,negPrev='';const negLast={};
 function hasF(k){const S=DATA.fm[k];return !!S&&(S.fixed||slotShown(k))&&slotRoom(k)===st.rm}
 function negTick(t){if(!negNext){negNext=t+R(3,6)*6e4;return}if(t<negNext)return;
  if(!evSeen()||['walk','eat','play','sleep'].includes(st.act)||st.req||rxn||st.ill||vis||t-st.evLast<6e4)return;
- negNext=t+R(6,12)*6e4;const L=DATA.negEv.filter(e=>e.id!==negPrev&&t-(negLast[e.id]||0)>36e5&&(!e.w||e.w(st)));if(!L.length)return;
+ negNext=t+R(4,8)*6e4;const L=DATA.negEv.filter(e=>e.id!==negPrev&&t-(negLast[e.id]||0)>36e5&&(!e.w||e.w(st)));if(!L.length)return;
  const e=pick(L),x=e.x?e.x():'',f=v=>String(v).replace(/\{x\}/g,x);negLast[e.id]=t;negPrev=e.id;st.evLast=t;
  tamaEv({sy:pick(e.sy).map(f),an:e.an,fx:e.fx,rx:e.rx});st.s.happy-=e.h;st.lastAct=t;fix();addLog(f(e.t));render();save()}
 // ---- 事件、成就、信件、每日 ----
@@ -1653,7 +1675,7 @@ function evCheck(){const t=now();if(t-evT<15000)return;evT=t;keepCheck();
   else if(e.sy){st.evLast=t;alb(m);tamaEv(e)}
   else{st.evLast=t;alb(m);toast(m)}
   addLog(m);save();return}}
-function dailyCheck(){dayRoll();if(st.day){st.day.hs+=st.s.happy;st.day.hn++}traitTick();const d=dk();if(st.lastDaily===d)return;st.lastDaily=d;const c=perks().daily;st.coins+=c;st.s.fr+=3;if(now()-st.fat.t>864e5)st.fat={n:0,t:0};hqLetter(c);dailyLetters();addLog(`塔瑪星總部寄來了軍費：${c} 枚`);toast(`塔瑪星總部寄來了軍費 ${c} 枚，信在信箱裏`);save()}
+function dailyCheck(){dayRoll();if(st.day){st.day.hs+=st.s.happy;st.day.hn++}traitTick();const d=dk();if(st.lastDaily===d)return;st.lastDaily=d;qDrift();const c=perks().daily;st.coins+=c;st.s.fr+=3;if(now()-st.fat.t>864e5)st.fat={n:0,t:0};hqLetter(c);dailyLetters();addLog(`塔瑪星總部寄來了軍費：${c} 枚`);toast(`塔瑪星總部寄來了軍費 ${c} 枚，信在信箱裏`);save()}
 // ---- 大冒險（即時）----
 let advAnim=false;
 const ADVLINK='<a class="lnk" href="https://illusive-cloister.github.io/tama-adventure/" target="_blank" rel="noopener">想體驗真正的他媽大冒險嗎？<br><small>前往《他媽大冒險》 →</small></a>';
@@ -1690,7 +1712,7 @@ function eat(id){const i=IT(id),s=st.s,t=now();if(st.sl.on)return toast('它在�
   if(r.n>=5){s.happy-=3;fix();close();bub('他媽！！\n（翻譯：又是飯糰？我要罷吃！）');save();return}
   if(r.n>=3){s.hunger+=i.h;s.happy-=4;st.c.feed++;fix();close();eatAnim(id);bub('他媽……\n（翻譯：又是飯糰……我想吃點別的。）');rxHit('eat',id);save();return}}
  else st.rb.n=0;
- s.hunger+=i.h;s.happy+=i.j;st.c.feed++;s.fr+=1;pq('c',-.5);fix();close();eatAnim(id);if(GRIEF[id])setTimeout(()=>{const q=pick(DATA.v[id]);applyFx(q[2]||{});fix();tamaEv({sy:q,an:'droop',rx:'sad'})},3950);else vsay(pick(DATA.v[id]));setTimeout(()=>eatCtx(id),GRIEF[id]?7200:2600);rxHit('eat',id);save()}
+ s.hunger+=i.h;s.happy+=i.j;st.c.feed++;s.fr+=1;pq('c',-.5);fix();close();eatAnim(id);if(GRIEF[id])setTimeout(()=>{const q=pick(DATA.v[id]);applyFx(q[2]||{});fix();st.s.happy-=10;fix();tamaEv({sy:q,an:'droop',rx:'sad',fx:'cloud'})},3950);else vsay(pick(DATA.v[id]));setTimeout(()=>eatCtx(id),GRIEF[id]?7200:2600);rxHit('eat',id);save()}
 const GRIEF={fishball:1,siumai:1,slurpee:1};
 function eatCtx(id){const X=DATA.eatx[id];if(!X||advAnim||mapMode||docked)return;const c=[];
  if(famS&&st.rm==='living'&&st.view==='living'){if(X[famS.id])c.push(['fam',famS.id]);if(famS.g&&X[famS.g.id])c.push(['guest',famS.g.id])}
@@ -1732,7 +1754,7 @@ function clerk(kind){const c=clerkSt[kind],t=now(),L0=kind==='food'&&nightShift(
 let goodsTab='toy',foodTab='food',furnSub='window';const GTABS=[['toy','玩具'],['furn','家具'],['deco','壁紙']],FTABS=[['food','食物'],['bath','洗澡'],['col','收藏']];
 const FSG=[['g_top','小櫃子',['stand','fish','music','pc']],['g_corner','角落',['piano','easel','scope']]],fsSlots=k=>{const g=FSG.find(x=>x[0]===k);return g?g[2]:DATA.fm[k]?[k]:[]};
 function shopGrid(kind){const L=lv(),all=DATA.items.filter(i=>i.p),list=(kind==='food'?all.filter(i=>i.t===foodTab):all.filter(i=>goodsTab==='deco'?ED(i):i.t===goodsTab)).sort((a,b)=>a.lv-b.lv||a.p-b.p);
- const cards=list.map(i=>{const o=st.inv[i.id],cnt=i.t==='food'||i.cons,lock=L<i.lv,fmS=i.t==='furn'&&Object.values(DATA.fm).find(S=>S.item===i.id),pic=lock?`<span class="gimg">${ICON('lock')}</span>`:ED(i)?`<i class="sw big" style="background:${i.e}"></i>`:fmS?`<span class="gimg">${mthumb(fmS.ms[0][0])}</span>`:i.im||(BIN.toy&&BIN.toy[i.id])?fimg(i,'gimg'):i.t==='col'?`<span class="gimg">${ICON('gift')}</span>`:`<span class="gimg">${i.e}</span>`;
+ const cards=list.map(i=>{const o=st.inv[i.id],cnt=i.t==='food'||i.cons,lock=L<i.lv,fmS=i.t==='furn'&&Object.values(DATA.fm).find(S=>S.item===i.id),pic=lock?`<span class="gimg">${ICON('lock')}</span>`:ED(i)?`<i class="sw big" style="background:${i.e};${SWP(i.e)}"></i>`:fmS?`<span class="gimg">${mthumb(fmS.ms[0][0])}</span>`:i.im||(BIN.toy&&BIN.toy[i.id])?fimg(i,'gimg'):i.t==='col'?`<span class="gimg">${ICON('gift')}</span>`:`<span class="gimg">${i.e}</span>`;
   const btn=lock?`<span class="lk">${ICON('lock')}Lv.${i.lv}</span>`:o&&!cnt?'<span class="own">已擁有</span>':`<button data-b="${i.id}" data-shop="${kind}">${ICON('coin')}${pr(i)}</button>`;
   return `<div class="gcard${lock?' locked':''}">${pic}<b>${lock?'？？？':i.n}</b>${cnt&&!lock?`<small class="have">持有 ${o||0}</small>`:''}<small class="ds">${lock?'親密度還不夠':(i.d||'')+(fmS&&fmS.grp?'<br>'+grpNote(fmS):'')}${!lock&&i.cf?`<br><b class="cfx">${cfTxt(i.cf)}</b>`:''}</small>${btn}</div>`});
  if(kind==='goods'&&goodsTab==='furn'){const subs=[],seen={};Object.entries(DATA.fm).filter(([k,S])=>S.ms.length>1||(S.item&&(IT(S.item)||{}).p)).forEach(([k,S])=>{const g=FSG.find(x=>x[2].includes(k));if(g){if(!seen[g[0]]){seen[g[0]]=1;subs.push([g[0],g[1]])}}else subs.push([k,S.n])});subs.push(['etc','其他']);const inFm=id=>Object.values(DATA.fm).some(S=>S.item===id);
@@ -2070,6 +2092,33 @@ DATA.negEv=[
  {id:'mosq',h:3,an:'shake',fx:'star',rx:'ouch',t:'tama醬想拍蚊子，結果拍到了自己。',sy:[['他媽！（啪的一聲拍了自己一下）','有蚊子！……拍到的是自己。']]},
  {id:'hiccup',h:3,an:'hop',rx:'sulk',t:'tama醬打嗝打個不停。',sy:[['他媽——嗝。他媽——嗝。','停不下來……侵略計劃要延期了。嗝。']]},
  {id:'forgot',h:4,an:'spin',fx:'q',rx:'gloom',t:'tama醬想說一件很重要的事，結果忘記了。',sy:[['他媽！……他媽？（轉了一圈）','剛才想說一件很重要的事。……忘了。好氣。']]}];
+// ---- v0.46 資料 ----
+// 新的雙人組合（key 的第一個人先開口）
+Object.assign(DATA.duo,{
+ ls_yz:[['柚～今天在學校有沒有被欺負？有的話告訴姐姐，姐姐去「談一談」。','……沒有。……ルシナ不要來學校。'],['柚～來試新衣服～這件有兔耳朵喔！','……不要。……是コロサギ的耳朵。'],['（摸着柚的頭）我們家的柚，越來越可愛了～','……（任她摸）……ルシナ的手，有昆蟲零食的味道。'],['柚，今晚想吃甚麼？讓南做～','……咖哩烏龍麵。……tama醬也要。']],
+ tr_nk:[['夏樹夏樹！我做了一個會自己發光的面具！看！','……在室內戴發光面具的人，我只認識你一個。'],['夏樹，今天的練習辛苦了！我帶了家裏的和菓子！','……又是羊羹。你家除了羊羹沒有別的嗎。……我吃。'],['夏樹是不是在等柚放學？嘿嘿～','……我只是剛好在這裏。這裏冷氣比較涼。'],['tama醬，夏樹其實很喜歡你喔！他昨天還——','太郎，閉嘴。']],
+ as_nk:[['葉さん，您今天的體脂率是多少？……不用回答，我看得出來。','……你這種問法，比直接罵我還難聽。'],['在別人家的客廳吃零食，真是職業選手的好榜樣呢。','……這是tama醬分給我的。你也要一塊嗎。'],['明天的訓練加量。理由？……沒有理由。','……你直接說是針對我就好了。'],['tama醬比您更懂得休息呢。您應該向它學習。','……被拿來和一顆球比較，我今天的運氣真好。']],
+ tr_kn:[['賢！你在寫甚麼？是新的小說嗎？可以讓我看看嗎？','不、不、不行！……這、這是……冰球的戰術筆記。'],['賢，下一章的主角是誰呀？','……是、是一顆白色的球。……還有隊、隊長。……不、不是那個意思！'],['我幫賢做了一支會發光的翻頁筆！','謝、謝謝……可、可是我是用手機寫的……']],
+ as_st:[['天水さん，您今天的後防站位比上週好了一點。只有一點點。','真的嗎！？青星教練稱讚我了！我要告訴賢！'],['（看着智吃點心）……一個蝦餃，大約四十卡。','教練連蝦餃都會算？……那我吃兩個就好。三個。'],['您當初連溜冰都不會呢。','哈哈，那時候是為了跟着賢才來的嘛！……現在也是。']],
+ mi_nk:[['……（一直盯着夏樹）','……南先生，你這樣盯着我，我會以為我欠了你錢。'],['……咖哩烏龍麵，煮多了。','……謝謝。……裏面沒有放奇怪的東西吧。'],['……柚今天幾點回來。','……為甚麼要問我。……五點半。'],['……（把一杯茶放在夏樹面前）','……謝謝。……這杯是熱的，你是不是在暗示甚麼。']],
+ ls_tr:[['太郎～姐姐買了新衣服給你喔～有蝴蝶結的～','咦！？又要換裝嗎！？……好、好吧，只換一件喔！'],['太郎的白頭髮好可愛～跟tama醬一樣白～','嘿嘿，我和tama醬是白色同盟！'],['球隊的經費還夠嗎？不夠的話，跟姐姐說一聲就好～','夠、夠的！……其實不太夠。謝謝ルシナ姐姐！']]});
+Object.assign(GUEST,{nk:[...GUEST.nk,'mi'],mi:[...GUEST.mi,'nk'],ls:[...GUEST.ls,'tr'],tr:['as','kn','ls'],as:['tr','st'],st:['kn','as'],kn:['st','tr']});
+// 更多讓心情變差的小事
+DATA.negEv.push(
+ {id:'nightmare',h:5,an:'droop',fx:'cloud',rx:'sad',w:()=>!isNight(),t:'tama醬想起昨晚的惡夢，悶悶不樂。',sy:[['他媽……（愣住）','昨晚夢到串燒全部變成了青椒。']]},
+ {id:'reflect',h:4,an:'droop',rx:'look',t:'tama醬看到自己的倒影，覺得自己不夠圓。',sy:[['他媽。（盯着窗上的倒影）','……今天的我，圓度只有百分之九十七。']]},
+ {id:'ballgone',h:5,an:'spin',fx:'q',rx:'sulk',w:()=>st.rm==='bed',t:'玩具球滾到床底，tama醬拿不到。',sy:[['他媽……（伸長觸手）','球滾到床底了。觸手不夠長。']]},
+ {id:'noise',h:4,an:'shake',fx:'anger',rx:'sulk',w:()=>!isNight(),t:'外面施工好吵，tama醬很煩躁。',sy:[['他媽！（捂着不存在的耳朵）','外面在施工！好吵！侵略也需要安靜的環境！']]},
+ {id:'cold',h:4,an:'shiver',fx:'cloud',rx:'gloom',w:()=>[11,0,1].includes(new Date().getMonth()),t:'天氣好冷，tama醬縮成一團。',sy:[['他媽……（縮成一團發抖）','好冷……果凍要結冰了。']]},
+ {id:'hot',h:4,an:'flat',fx:'drop',rx:'gloom',w:()=>[6,7,8].includes(new Date().getMonth()),t:'天氣好熱，tama醬快融化了。',sy:[['他媽……（攤成一片）','好熱……我在融化……救命……']]},
+ {id:'nomail',h:4,an:'droop',rx:'sad',t:'tama醬去信箱看了看，沒有新的信。',sy:[['他媽……（看着空空的信箱）','母星今天也沒有寫信來。']]},
+ {id:'skwsmell',h:5,an:'shake',rx:'sulk',t:'外面飄來串燒的香味，但tama醬吃不到。',sy:[['他媽……（拼命聞）','外面有人在烤串燒……那不是我的串燒。']]},
+ {id:'spider',h:4,an:'jump',fx:'anger',rx:'scare',t:'一隻小蜘蛛從天花板吊下來，tama醬嚇了一跳。',sy:[['他媽！！（彈了起來）','天花板掉了一隻蜘蛛下來！牠在對我笑！']]},
+ {id:'slip',h:5,an:'flat',fx:'star',rx:'ouch',w:()=>st.rm==='bed',t:'tama醬踩到玩具球，滑倒了。',sy:[['他媽！（踩到球，滑倒）','球背叛了我。']]},
+ {id:'selfrps',h:3,an:'droop',rx:'sulk',t:'tama醬自己跟自己猜拳，輸了。',sy:[['他媽……（看着自己的觸手）','自己跟自己猜拳……輸了。輸給了自己。']]},
+ {id:'backroom',h:5,an:'spin',fx:'q',rx:'gloom',w:()=>(st.rm==='living'?st.eqL:st.eq).wall==='#d8c87c',t:'tama醬在黃色牆紙前轉了好幾圈，覺得自己迷路了。',sy:[['他媽……？（轉了好幾圈）','這面牆……剛才是不是見過？我好像走不出去了。']]});
+// 所有減心情的小事扣多一點
+DATA.negEv.forEach(e=>e.h=Math.round(e.h*1.3));
 const ownModel=(k,id)=>{const S=DATA.fm[k];return S.ms[0][0]===id?(S.fixed||!!st.inv[S.item]):!!st.inv['m_'+id]};
 const slotModel=k=>{const m=st.fm[k];return m&&ownModel(k,m)?m:DATA.fm[k].ms[0][0]};
 const slotShown=k=>{const S=DATA.fm[k];return S.fixed||(st.inv[S.item]&&st.furn.includes(S.item))};
@@ -2083,7 +2132,7 @@ function winState(id){const h=dayHash(),m=new Date().getMonth();if(h%4===0)retur
 function fname(k,id,t){if(k==='window')return id+'_'+winState(id);if(k==='door')return id+(t<doorT?'_OPEN':'_CLOSE');if(id==='EASEL'){if(st.act==='paint'&&!st.sl.on){const i=Math.floor((t-actT)/2200);return 'EASEL_'+(i<4?i+2:easelEnd||6)}return 'EASEL_'+(easelEnd||1)}const a=DATA.fa[id];if(!a)return id;const arr=a.i||(a.use&&st.act===a.use&&!st.sl.on?a.on:a.off);return id+'_'+arr[Math.floor(t/a.ms)%arr.length]}
 const FSRC=n=>BIN.furn[n]?'data:image/png;base64,'+BIN.furn[n]:'';
 const mthumb=id=>{const n=BIN.furn[id]?id:BIN.furn[id+'_1']?id+'_1':BIN.furn[id+'_CLOSE']?id+'_CLOSE':id+'_DAY';return `<img class="mthumb" src="${FSRC(n)}" alt="">`};
-function decor(){grpFix();const EQ=st.view==='living'?st.eqL:st.eq;$('#room').style.backgroundColor=EQ.wall||'';$('.floor').style.backgroundColor=EQ.floor||'';document.querySelectorAll('.fz').forEach(e=>e.remove());const room=$('#room'),nt=$('#night'),t=now();
+function decor(){grpFix();const EQ=st.view==='living'?st.eqL:st.eq;$('#room').style.backgroundColor=EQ.wall||'';$('.floor').style.backgroundColor=EQ.floor||'';{const W=WPAT[EQ.wall],F=WPAT[EQ.floor];$('#room').style.backgroundImage=W?W.i:'';$('#room').style.backgroundSize=W?W.z:'';$('.floor').style.backgroundImage=F?F.i:'';$('.floor').style.backgroundSize=F?F.z:''}document.querySelectorAll('.fz').forEach(e=>e.remove());const room=$('#room'),nt=$('#night'),t=now();
  $('#room').classList.toggle('living',st.view==='living');
  Object.entries(DATA.fm).forEach(([k,S])=>{if(!slotShown(k)||slotRoom(k)!==st.view)return;const id=slotModel(k),n=fname(k,id,t),d=document.createElement('div');d.className='fz fm';d.dataset.k=k;d.dataset.m=id;d.dataset.n=n;
   d.style.cssText=`left:${S.x}%;top:${slotY(k)}%;z-index:${slotZ(k)};--pad:${BIN.fpad[id]||0};--w:${S.w||33}%`;
@@ -2201,7 +2250,7 @@ function bathe(id){if(st.sl.on)return toast('它在睡覺');if(st.s.hyg>92)retur
  st.s.hyg+=40;st.s.happy-=2;st.s.fr+=1;if(it&&it.fx)applyFx(it.fx);fix();react('joy');vsay(pick(DATA.v[id]||DATA.v.sponge));bubbles(it&&it.cons?26:14);shy=now()+2000;rxHit('bath');render();save()}
 // ---- 裝修 ----
 let decoRm='';
-function openDeco(rm){if(rm)decoRm=rm;if(!decoRm)decoRm=st.view;const EQ=decoRm==='living'?st.eqL:st.eq,own=t=>DATA.items.filter(i=>i.t===t&&st.inv[i.id]),sw=(t,list,k)=>[{id:'-',n:'預設',e:''},...list].map(w=>`<button class="swb${(EQ[t]||'')===w.e?' on':''}" data-${k}="${w.id}"><i class="sw" style="background:${w.e||`var(--${t})`}"></i><small>${w.n}</small></button>`).join('');
+function openDeco(rm){if(rm)decoRm=rm;if(!decoRm)decoRm=st.view;const EQ=decoRm==='living'?st.eqL:st.eq,own=t=>DATA.items.filter(i=>i.t===t&&st.inv[i.id]),sw=(t,list,k)=>[{id:'-',n:'預設',e:''},...list].map(w=>`<button class="swb${(EQ[t]||'')===w.e?' on':''}" data-${k}="${w.id}"><i class="sw" style="background:${w.e||`var(--${t})`};${SWP(w.e)}"></i><small>${w.n}</small></button>`).join('');
  let h=GH('裝修',0,'brush','home')+`<div class="tabs t2"><button data-dr="bed" class="${decoRm==='bed'?'on':''}">睡房</button><button data-dr="living" class="${decoRm==='living'?'on':''}">客廳</button></div><b class="sub">牆紙</b><div class="swg">${sw('wall',own('wall'),'dw')}</div><b class="sub">地板</b><div class="swg">${sw('floor',own('floor'),'dfl')}</div>`;
  Object.entries(DATA.fm).forEach(([k,S])=>{if(S.item&&!st.inv[S.item])return;if(slotRoom(k)!==decoRm)return;const on=slotShown(k),cur=slotModel(k),ms=S.ms.filter(m=>ownModel(k,m[0]));
   h+=`<div class="dsec"><b>${S.n}</b>${S.item?`<button data-df="${S.item}">${on?'收起':'擺出來'}</button>`:''}</div><div class="swg">${ms.map(m=>`<button class="swb${m[0]===cur?' on':''}" data-dm="${k}|${m[0]}">${mthumb(m[0])}<small>${m[1]}</small></button>`).join('')}</div>${S.grp?`<p class="gnote">${grpNote(S)}</p>`:''}`;
@@ -2221,7 +2270,7 @@ function openMap(){fromMap=false;if(docked)undock();if(!mapMode)outSnap={fam:fam
  mv.innerHTML=('<div class="map inscr">'+MAPSVG+DATA.places.map(p=>{const lock=L<p.lv,pi=`<span class="pi" style="--c:var(${p.c});--cd:var(${p.c}-d)">${ICON(lock?'lock':p.i)}</span>`;
   return p.id==='home'?`<button class="pin here" data-home="1" style="left:${p.x}%;top:${p.y}%" aria-label="回家">${pi}<small>倉骨家・回家</small></button>`:`<button class="pin${!lock&&!placeOpen(p.k)&&p.k!=='tackle'?' closed':''}" data-a="${p.k}" ${lock?'disabled':''} style="left:${p.x}%;top:${p.y}%" aria-label="${p.n}${lock?'（Lv.'+p.lv+' 解鎖）':''}">${pi}<small>${lock?'Lv.'+p.lv:p.n+(placeOpen(p.k)?'':p.k==='tackle'?'・無人看店':'・休息中')}</small></button>`}).join('')+`${ill||L<3?`<p class="maphint">${ill?'tama醬生病了，先去診所看看吧。':'親密 Lv.3 才能出門。'}</p>`:''}</div>`);render()}
 function placeOk(p){const t=now(),s=st.s;if(lv()<p.lv)return false;if(st.ill){sickRefuse();return false}if(st.sl.on||vis||advAnim){toast('現在不是出門的時候');return false}
- const left=(st.pl[p.id]||0)+12e5-t;if(left>0){toast(`剛去過${p.n}，約 ${Math.ceil(left/6e4)} 分鐘後再去吧`);return false}
+ const left=(st.pl[p.id]||0)+(p.id==='fishing'?3e5:12e5)-t;if(left>0){toast(`剛去過${p.n}，約 ${Math.ceil(left/6e4)} 分鐘後再去吧`);return false}
  if(s.energy<25||s.hunger<20){toast('它太累或太餓了，先休息、吃點東西');return false}
  if(p.fee&&!(p.free&&st.inv[p.free])&&st.coins<p.fee){toast(`門票 ${p.fee} 金幣，不夠`);return false}return true}
 function startPlace(p){const t=now();pq('n',-.8);if(p.fee&&!(p.free&&st.inv[p.free]))st.coins-=p.fee;st.pl[p.id]=t;st.lastOut=t;st.c.out++;st.s.energy-=12;fix();advAnim=true;st.req=null;nx=null;$('#away').textContent=`tama醬去了${p.n}…`;rxHit('out');render()}
@@ -2514,7 +2563,7 @@ function render(){const s=st.s,t=now();mood=calcMood();{const ch=stStates().map(
  {const d=new Date(t),z=n=>String(n).padStart(2,'0');$('#clk').innerHTML=`${ICON('clock')}第${days()}天 ${z(d.getHours())}:${z(d.getMinutes())}`}$('#coin').innerHTML=coinT();
  $('#night').style.opacity=isNight()?.45:0;$('#room').classList.toggle('night-on',isNight());{const f=festToday(),fk=f?FESTK(f[3]):SEASK();document.querySelectorAll('.fest').forEach(e=>{if(e.dataset.f===fk)return;e.dataset.f=fk;const sv=fk&&DATA.festSvg[fk];e.innerHTML=sv?sv[e.classList.contains('wfest')?0:1]:''})}$('#away').style.display=advAnim?'flex':'none';
  {const b=$('#tama .bub');b.classList.toggle('bl',st.x<24);b.classList.toggle('br',st.x>76);const fb=$('#fr .bub'),fx=parseFloat($('#fr').style.left)||50;fb.classList.toggle('bl',fx<24);fb.classList.toggle('br',fx>76)}if(st.x!==slideX0){slideDir=st.x>slideX0?1:-1;slideX0=st.x}wandPos();$('#tama').classList.toggle('slide',now()<slideT);
- const T=$('#tama');T.style.display=advAnim||st.rm!==st.view?'none':'';if(vis)$('#fr').style.visibility=st.view===(vis.rm||'bed')?'':'hidden';document.querySelectorAll('.toyfly,.bbl').forEach(e=>e.style.visibility=st.view===st.rm?'':'hidden');$('#room').classList.toggle('dancing',st.act==='disco'&&st.rm==='bed'&&st.view==='bed');rmswDraw();famDraw();{const vh=st.view===st.rm?'':'hidden';document.querySelectorAll('#room .toyfly,#room .bbl,#room .spark').forEach(e=>e.style.visibility=vh)}$('#room').classList.toggle('playing',st.act==='play');T.style.left=st.x+'%';T.style.top=st.y+'%';if(now()<(st.blush||0))T.dataset.blush=1;else delete T.dataset.blush;T.style.zIndex=(T.querySelector('.bub')&&T.querySelector('.bub').classList.contains('on'))?300:tamaZ();
+ const T=$('#tama');T.style.display=advAnim||st.rm!==st.view?'none':'';if(vis)$('#fr').style.visibility=st.view===(vis.rm||'bed')?'':'hidden';document.querySelectorAll('.toyfly,.bbl').forEach(e=>e.style.visibility=st.view===st.rm?'':'hidden');$('#room').classList.toggle('dancing',st.act==='disco'&&st.rm==='bed'&&st.view==='bed');rmswDraw();famDraw();{const vh=st.view===st.rm?'':'hidden';document.querySelectorAll('#room .toyfly,#room .bbl,#room .spark').forEach(e=>e.style.visibility=vh)}$('#room').classList.toggle('playing',st.act==='play');T.style.left=st.x+'%';T.style.top=st.y+'%';if(now()<(st.blush||0))T.dataset.blush=1;else delete T.dataset.blush;T.style.zIndex=(T.querySelector('.bub')&&T.querySelector('.bub').classList.contains('on'))?300:(st.req||petOn)?260:tamaZ();
  const fl='',k=mood+st.act+fl+(st.req?'q':'')+(st.ill?'s':'')+(petOn?'p':'')+(st.req&&st.req.t==='pat'?'a':'')+(st.x<45?'r':'');
  if(k!==key){key=k;T.className=`sp a-${st.act}${st.req?' ask':''}${st.ill?' sick':''}${fl}${petOn?' petting':st.req&&st.req.t==='pat'&&st.act==='ask'?' asking':''}${st.x<45?' bR':''}`}
  
