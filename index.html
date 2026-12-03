@@ -300,7 +300,7 @@ button.mini{min-height:0;padding:5px 12px;font-size:12.5px;margin-top:8px}
 <div id="app">
   <div class="egg">
   <div class="charm" aria-hidden="true"><span class="ring"></span><svg class='bow' viewBox='0 0 92 34'><path d='M46 17C36 2 12 2 12 15c0 12 24 14 34 2z'/><path d='M46 17C56 2 80 2 80 15c0 12-24 14-34 2z'/><path d='M42 20l-8 14 7-2 3 3 2-14zM50 20l8 14-7-2-3 3-2-14z'/><circle cx='46' cy='17' r='6'/><ellipse class='hl' cx='24' cy='10' rx='6' ry='2.5'/><ellipse class='hl' cx='68' cy='10' rx='6' ry='2.5'/></svg></div>
-  <div class="screen"><div class="lcd"><h1 class="brand">他媽他媽哥池<i>v0.48</i></h1><span class="chip" id="clk"></span><span class="chip" id="coin"></span></div><div id="mapv" hidden></div><div id="dockv" hidden></div><div id="room">
+  <div class="screen"><div class="lcd"><h1 class="brand">他媽他媽哥池<i>v0.49</i></h1><span class="chip" id="clk"></span><span class="chip" id="coin"></span></div><div id="mapv" hidden></div><div id="dockv" hidden></div><div id="room">
    <div class="floor"></div>
    <div class="f" id="ball" style="left:54%;top:88%;font-size:20px;z-index:88"><span></span></div>
    <div class="sp" id="fr" hidden><div class="bub"></div><div class="in"></div></div>
@@ -322,6 +322,14 @@ button.mini{min-height:0;padding:5px 12px;font-size:12.5px;margin-top:8px}
 </div>
 <div id="ov"><div id="box" role="dialog" aria-modal="true"></div></div><div id="toast" role="status"></div><input type="file" id="fin" accept=".json,application/json" hidden>
 <style>
+/* v0.49 */
+#fr:has(.bub.on){z-index:230!important}
+.night-on .fm .ffest{filter:brightness(.8) saturate(.92) drop-shadow(1.2px 0 0 #fff) drop-shadow(-1.2px 0 0 #fff) drop-shadow(0 1.2px 0 #fff) drop-shadow(0 -1.2px 0 #fff)}
+.nng{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:4px 0 6px}
+.nnc{background:var(--card,#fff);border-radius:12px;padding:4px;text-align:center;box-shadow:0 1px 0 rgba(150,130,190,.2)}
+.nnc svg{width:100%;aspect-ratio:1;display:block;border-radius:8px}.nnc small{display:block;font-size:11px;line-height:1.2;margin-top:2px}
+.nnc.lk>span{display:grid;place-items:center;aspect-ratio:1;border-radius:8px;background:rgba(170,155,215,.15)}
+.tabs.t6.ctabs button{font-size:11px;padding:4px 0}
 /* v0.48 */
 .frw .ft{font-size:12px;line-height:1.4;font-weight:600}.frw{font-size:12px!important;align-items:flex-start}.frw .ck{flex:none;margin-top:2px}
 .fstabs{margin:2px 0 4px}.fstabs button{font-size:11px;padding:4px 0;line-height:1.15;color:#d9a520}.fstabs button small{display:block;color:var(--ink2);font-size:10px}
@@ -446,7 +454,8 @@ menus:{
  home:[{k:'feed',i:'rice',t:'餵食',lv:1,c:'--butter'},{k:'pat',i:'hand',t:'摸頭',lv:1,c:'--pink'},{k:'play',i:'ball',t:'玩耍',lv:2,c:'--mint'},{k:'bathe',i:'bubble',t:'洗澡',lv:2,c:'--blue'},{k:'sleep',i:'moon',t:'睡覺',lv:1,c:'--lav'},{k:'games',i:'game',t:'小遊戲',lv:4,c:'--peach'},{k:'deco',i:'brush',t:'裝修',lv:3,c:'--pink'},{k:'mail',i:'mail',t:'信箱',lv:1,c:'--butter'}],
  out:[{k:'food',i:'shop',t:'便利店',lv:3,c:'--butter',d:'食物・洗澡・收藏'},{k:'goods',i:'gift',t:'雜貨店',lv:3,c:'--pink',d:'玩具・家具・牆紙'},{k:'clinic',i:'plus',t:'診所',lv:3,c:'--mint',d:'看醫生'},{k:'adv',i:'star',t:'大冒險',lv:4,c:'--blue',d:'即時出發'}],
  book:[{k:'records',i:'book',t:'回憶',lv:1,c:'--pink'},{k:'awayh',i:'clock',t:'你不在時',lv:1,c:'--blue'},{k:'friends',i:'paw',t:'朋友',lv:3,c:'--butter'},{k:'lvinfo',i:'heart',t:'親密度',lv:1,c:'--lav'},{k:'save',i:'disk',t:'存檔',lv:1,c:'--mint'},{k:'upd',i:'note',t:'更新',lv:1,c:'--peach'}]},
-upd:[{v:'0.48',items:["「回憶 → 收藏」分成五個小分頁：商店、人類、吉祥物、盲盒、筆記。人類分頁也可以看柚的紀念品、賢的小說和寧々的畫；吉祥物分頁可以看朋友寄來的全部紀念品。", "畫架和飯碗放大了一點，畫畫的過程看得清楚了。", "障子牆紙的格子放大、拉長，比較像真的障子。", "全解鎖密碼也會解鎖全部收藏品、紀念品和盲盒公仔，再送三張朋友召喚券。", "盲盒公仔「玩具槍」改名為「嚴肅」（它手上其實沒有槍）。", "裝修頁精簡了：小櫃子上面的東西（魚缸、唱片機、電腦）和睡房角落的東西（鋼琴、畫架、望遠鏡）各合併成一欄，點一下就會換上。", "屏幕相框預設開啟自動輪播畫作。", "買了家具、新款式、牆紙和地板之後，不會再自動換上，送到倉庫之後自己去「互動 → 裝修」佈置。", "抽到重複的盲盒公仔時，tama醬有更多不同的反應，而且心情會變差一點（抽到第四個一樣的會更差）。", "魚類圖鑑：手機上收集獎勵的字不會再特別大；魚按星數分成小分頁，不用一直滑到底。", "tama醬把重複的公仔排成一列，宣佈成立「塔瑪星地球分部第一小隊」。隊員全部都是凶腹袋。"]},
+upd:[{v:'0.49',items:["狀態欄心聲修正：客廳有人時不會再說「客廳好安靜」之類的話；講到某位客人的心聲（例如想戴太郎的面具），只會在那個人在場時出現。", "對話不會再被打斷：剛出現的對話氣泡至少會顯示一陣子才會被下一句換掉；有人在說話時，隨機的小事件和吉祥物的互動會等對話說完才發生。", "吉祥物在客廳說話時，氣泡會浮到人類前面，不會再被擋住。", "客廳畫框上的節日貼紙，晚上也會跟着變暗。", "全解鎖密碼會把賢的小說全部寄到信箱（自動收藏）。", "「回憶 → 收藏」再分頁：出門、人類、互動、吉祥物、盲盒、筆記。「互動」分頁集中顯示柚的紀念品、賢的小說和寧々畫的畫（直接看到畫）。", "收藏品不再在便利店賣，改為出門撿：公園、圖書館、水族館、冰球場、學校和河邊釣魚各有兩三件可以撿到，原有的四件也搬到這些地點；已經買了的會保留。", "tama醬在河邊撿到一顆很圓的石頭，說是它的弟弟。石頭到現在都沒有說話。"]},
+{v:'0.48',items:["「回憶 → 收藏」分成五個小分頁：商店、人類、吉祥物、盲盒、筆記。人類分頁也可以看柚的紀念品、賢的小說和寧々的畫；吉祥物分頁可以看朋友寄來的全部紀念品。", "畫架和飯碗放大了一點，畫畫的過程看得清楚了。", "障子牆紙的格子放大、拉長，比較像真的障子。", "全解鎖密碼也會解鎖全部收藏品、紀念品和盲盒公仔，再送三張朋友召喚券。", "盲盒公仔「玩具槍」改名為「嚴肅」（它手上其實沒有槍）。", "裝修頁精簡了：小櫃子上面的東西（魚缸、唱片機、電腦）和睡房角落的東西（鋼琴、畫架、望遠鏡）各合併成一欄，點一下就會換上。", "屏幕相框預設開啟自動輪播畫作。", "買了家具、新款式、牆紙和地板之後，不會再自動換上，送到倉庫之後自己去「互動 → 裝修」佈置。", "抽到重複的盲盒公仔時，tama醬有更多不同的反應，而且心情會變差一點（抽到第四個一樣的會更差）。", "魚類圖鑑：手機上收集獎勵的字不會再特別大；魚按星數分成小分頁，不用一直滑到底。", "tama醬把重複的公仔排成一列，宣佈成立「塔瑪星地球分部第一小隊」。隊員全部都是凶腹袋。"]},
 {v:'0.47',items:["新食物和花紋牆紙地板改為按等級解鎖（Lv.3 至 Lv.12），不會一開始就全部買得到。", "雜貨店再多八款牆紙地板：倉骨家風的金屏風牆紙、賭場紅絨牆紙、黑漆木地板、賭場綠絨地毯、虎皮地毯；還有不知道為甚麼會賣的封鎖線牆紙、染血的牆和染血的地板（店員說是草莓果醬）。", "釣具店無人看店時，畫面改回和平時一樣的方形版面：櫃枱上只剩一張紙條。", "泡泡沐浴球變成盲盒：洗完之後會浮出一顆膠囊，裏面是隨機的吉祥物公仔，共 30 款（善良的貓、凶腹袋、コロサギ、tama醬各有不同的動作和表情，有稀有款）。大獎是「朋友召喚券」：打一次電話不用錢，對方一定會來。", "「回憶 → 收藏」分成三個小分頁：收藏品、盲盒公仔、筆記（地球知識筆記搬到這裏）。新增成就「扭蛋新手」「公仔櫃」。", "在人或吉祥物面前吃東西的特別對話增加了：智看到燒賣和魚蛋、南看到杯麵和咖喱、夏樹看到薯條和串燒、太郎看到年糕、凶腹袋看到年糕和湯、コロサギ看到草莓果醬麵包等等。", "修正：殺人兔書架的介紹和台詞說耳朵上放了書，其實沒有。", "tama醬抽到了第三個一模一樣的凶腹袋公仔。它把三個並排放好，說這是凶腹袋一家。"]},
 {v:'0.46',items:["修正：體力增加時，提示會顯示「體力 +96」之類很大的數字（其實沒有加這麼多）。", "新增七組雙人對話：ルシナ和柚、夏樹和太郎、夏樹和青星、夏樹和南、太郎和賢、青星和智、ルシナ和太郎；這些組合也會一起來客廳。", "客廳有兩個人的時候，tama醬求互動時會站到最前面，不會再被夾在兩人中間點不到。", "河邊釣魚的冷卻由二十分鐘縮短為五分鐘。", "性格修正：以前性格數值接近中間時，會一律當成「動黏奇直」，所以大家都變成陽光導遊；現在每隻tama醬有自己的天生傾向，性格每天也會自然地晃動一點。摸頭對「黏人」和「坦率」的影響減少；看電視、躺沙發、烤火會變懶，自己看窗外、畫畫、研究地球儀會變獨立。", "讓心情變差的小事再多十二種（例如惡夢、施工噪音、天冷天熱、被蜘蛛嚇到、滑倒），而且扣得多一點、發生得頻密一點。吃完咖喱魚蛋、燒賣、思樂冰之後，那種神祕的感覺會讓心情變差。連續戳tama醬太多次，它會生氣。", "雜貨店新增花紋牆紙和地板：障子牆紙、青海波牆紙、榻榻米、黑白格地板，還有黃色辦公室牆紙和潮濕的舊地毯。", "tama醬在黃色牆紙前轉了三圈，回到了原來的位置。它說這不可能，因為它是一直向前走的。"]},
 {v:'0.45',items:["食物圖換成新畫的版本，便利店新增十種食物：蘋果、橙、薯條、漢堡包、章魚燒、咖喱魚蛋、燒賣、思樂冰、珍珠奶茶，還有年糕福袋（真貨）。", "在特定的人或吉祥物面前吃東西會有特別的對話，例如在ルシナ面前吃昆蟲食品或殺人兔棉花糖、在コロサギ面前吃殺人兔棉花糖、在凶腹袋面前吃年糕福袋。", "接串燒的食材和炸彈換成畫的圖：肉、菇和蔥。", "上一版新增的動作圖放大了，和家裏平常的tama醬一樣大。和書架互動時，tama醬會戴上眼鏡看書。", "小遊戲開始之後，遊戲畫面會直接顯示在屏幕裏；玩的時候家裏的tama醬會暫停活動，不會再像有分身一樣在房間裏走來走去。", "吹泡泡時，泡泡棒會跟着tama醬一起移動，不會再停在半空。", "釣具店休息時改為「無人看店」：還是可以進去看魚類圖鑑和雜物圖鑑，但不能買東西。", "tama醬吃完燒賣之後望着窗外很久。它說沒甚麼，只是覺得今天的雲很像一個人。"]},
@@ -1122,6 +1131,22 @@ DATA.figs=[];[['neko','善良的貓',[['neko_1','叼刀'],['neko_2','斜眼'],['
  ['kin','凶腹袋',[['kin_1','發呆'],['kin_2','流口水'],['kin_3','帶子飛揚'],['kin_h1','閃亮'],['kin_h2','超閃亮',1],['kin_q','疑問'],['kin_s','冒汗']]],
  ['koro','コロサギ',[['koro_1','純白'],['koro_2','一滴果醬'],['koro_3','兩滴果醬'],['koro_4','果醬滿瀉',1],['koro_h1','閃亮'],['koro_h2','超閃亮'],['koro_q','疑問'],['koro_s','察覺']]],
  ['tama','tama醬',[['1','發呆'],['HAPPY_2','開心'],['SLEEP_1','睡覺'],['FOOD_2','吃飯'],['SKATE_1','溜冰'],['MUSIC_3','聽音樂'],['TOY_GUN_1','嚴肅'],['JYANKEN_WIN','猜拳勝利',1]]]].forEach(([m,mn,L])=>L.forEach(([k,n,r])=>DATA.figs.push({id:'fg_'+k,m,mn,k,n,r:r?1:0})));
+// ---- v0.49：收藏品改為出門撿（舊的四件也搬到地點） ----
+[['c1','school','柚的同款。在學校的走廊撿到，總部好像比較願意寄錢。'],['c2','aquarium','有了它，去水族館不用買門票。在水族館的失物認領處，被當成tama醬的東西交給了它。'],['c3','library','拿着它，好像會更想學東西。夾在圖書館的一本書裏面。'],['c4','park','倉骨家門牌的小模型。在公園的長椅下面撿到，掛在門口，客人好像比較容易找到這裏。']].forEach(([id,pl,d])=>{const i=DATA.items.find(x=>x.id===id);if(i){i.pl=pl;i.p=0;i.d=d;i.n=i.n.replace('（收藏）','')}});
+DATA.items.push(
+ {id:'pc_clover',t:'col',pl:'park',n:'四葉幸運草',e:'',lv:1,d:'在公園的草地上找了很久才找到。夾成了書籤。',cf:{t:'dec',k:'happy',v:.04}},
+ {id:'pc_frisbee',t:'col',pl:'park',n:'褪色的飛盤',e:'',lv:1,d:'不知道是誰丟了的飛盤。tama醬試過丟，飛盤飛走了，它被留在原地。',cf:{t:'adv',v:.04}},
+ {id:'pc_bookmark',t:'col',pl:'library',n:'圖書館的書籤',e:'',lv:1,d:'印着「請安靜」。tama醬每次看到都會小聲說「他媽」。',cf:{t:'learn',v:.05}},
+ {id:'pc_notice',t:'col',pl:'library',n:'過期的還書通知單',e:'',lv:1,d:'不是tama醬的。但它決定先收着，以免那個人被罵。',cf:{t:'dec',k:'energy',v:.03}},
+ {id:'pc_penguin',t:'col',pl:'aquarium',n:'企鵝造型橡皮擦',e:'',lv:1,d:'紀念品店的扭蛋。企鵝的肚子和tama醬一樣白。',cf:{t:'dec',k:'happy',v:.03}},
+ {id:'pc_badge',t:'col',pl:'aquarium',n:'先遣隊的小徽章',e:'',lv:1,d:'紀念品店角落的先遣隊偷偷塞給它的。背面刻着塔瑪星的字。',cf:{t:'vis',v:.05}},
+ {id:'pc_towel',t:'col',pl:'rink',n:'天狼星應援毛巾',e:'',lv:1,d:'觀眾席上撿到的。印着「SIRIUS」，有一點汗味。',cf:{t:'daily',v:2}},
+ {id:'pc_puckchip',t:'col',pl:'rink',n:'缺了一角的冰球',e:'',lv:1,d:'被打到撞牆、缺了一角的比賽用冰球。很有歷史的樣子。',cf:{t:'adv',v:.05}},
+ {id:'pc_chalk',t:'col',pl:'school',n:'粉筆頭',e:'',lv:1,d:'教室黑板下面撿到的。用它寫字，好像會變聰明。',cf:{t:'learn',v:.04}},
+ {id:'pc_handbook',t:'col',pl:'school',n:'學生手冊',e:'',lv:1,d:'德風會的學生手冊。裏面寫着很多校規，tama醬全部都違反了。',cf:{t:'call',v:.05}},
+ {id:'pc_scale',t:'col',pl:'fishing',n:'閃亮的魚鱗',e:'',lv:1,d:'在陽光下會變成七種顏色。拿去店裏，店員好像會便宜一點。',cf:{t:'disc',v:1}},
+ {id:'pc_stone',t:'col',pl:'fishing',n:'河邊的圓石頭',e:'',lv:1,d:'很圓，很光滑，跟tama醬有點像。它說這是它的弟弟。',cf:{t:'dec',k:'hyg',v:.03}});
+function pcolDrop(pl,p){const L=DATA.items.filter(i=>i.t==='col'&&i.pl===pl&&!st.inv[i.id]);if(!L.length||Math.random()>p)return null;const i=pick(L);st.inv[i.id]=1;alb(`在${(PCOLP.find(x=>x[0]===pl)||[0,'外面'])[1]}撿到了收藏品「${i.n}」。`);return i}
 function sanitize(r){const d=def();if(!r||typeof r!=='object'||Array.isArray(r))return d;const T=now(),ts=t=>num(t,0,T+864e5,T),t0=t=>num(t,0,T+864e5,0),o=k=>r[k]&&typeof r[k]==='object'&&!Array.isArray(r[k])?r[k]:{};
  for(const k in d.s)d.s[k]=num(o('s')[k],0,k==='fr'?1e6:100,d.s[k]);
  for(const k in d.p)d.p[k]=num(o('p')[k],0,40,0);
@@ -1192,7 +1217,8 @@ function lvWatch(){const L=lv();if(L<lastLv){lastLv=L;return}if(L<=lastLv)return
  queue(()=>show(`${GH('親密 Lv.'+L,0,'heart','book')}<div class="card"><b>${nm}</b><br>${tip}${gift?'<br>'+gift:''}</div><button class="wide" data-c="1">好耶</button>`));if(DATA.tut[L]&&!st.tut[L])queue(()=>showTut(L))}
 // ---- 時間、說話 ----
 let bubT=0,fbT=0;
-function bub(m,f){const b=$(f?'#fr .bub':'#tama .bub');b.textContent=m;b.classList.add('on');b._ts=now();bubSoon();clearTimeout(f?fbT:bubT);const x=setTimeout(()=>b.classList.remove('on'),f?3500:3200);f?fbT=x:bubT=x}
+function talkBusy(){const t=now();return [...document.querySelectorAll('#room .bub.on')].some(b=>t-(b._ts||0)<3400)}
+function bub(m,f,_r){const b0=$(f?'#fr .bub':'#tama .bub');if(b0&&b0.classList.contains('on')&&now()-(b0._ts||0)<1500&&(_r||0)<3){setTimeout(()=>bub(m,f,(_r||0)+1),1600-(now()-(b0._ts||0)));return}const b=b0;b.textContent=m;b.classList.add('on');b._ts=now();bubSoon();clearTimeout(f?fbT:bubT);const x=setTimeout(()=>b.classList.remove('on'),f?3500:3200);f?fbT=x:bubT=x}
 function line(q){let a=q[0],t=q[1]||'';const acts=[];t=t.replace(/（[^（）]*）/g,m=>{acts.push(m);return''}).trim();a+=acts.join('');if(st.ill&&st.ill.id==='lang'){a=a.replace(/他媽/g,'媽他');t=[...t].reverse().join('')}bub(a+(t&&!/^[…。\s]*$/.test(t)?'\n（翻譯：'+t+'）':''))}
 const lastL={};const pickNR=(k,L)=>{let x=pick(L);for(let i=0;i<4&&L.length>1&&x===lastL[k];i++)x=pick(L);lastL[k]=x;return x};
 let say=k=>{if((k==='invite'||k==='show')&&st.req&&st.req.toy&&st.req.toy!=='ball'){const n=(TOYS().find(i=>i.id===st.req.toy)||{}).n;if(n){line([k==='invite'?'他媽他媽！（舉起'+n+'）':'他媽！（把'+n+'舉得高高的）',k==='invite'?'一起玩'+n+'吧！':'看！我的'+n+'！']);const r=SAYR[k];if(r)react(r);return}}line(pickNR('s'+k,DATA.say[k]||DATA.say.hello));const r=SAYR[k];if(r)react(r)};
@@ -1253,7 +1279,13 @@ function mindPick(mk){const C=DATA.mindC,h=new Date().getHours(),m=new Date().ge
  const base=DATA.mind[mk]||DATA.mind.neutral,act=!DATA.moodLabel[mk],G=[[base,1]];if(c.length)G.push([c,act?.18:.5]);
  const ss=stStates();ss.forEach(k=>G.push([DATA.stMind[k],k.endsWith('_low')?(act?.5:1):.3]));Object.entries(DATA.stCombo).forEach(([k,v])=>{if(k.split('+').every(q=>ss.includes(q)))G.push([v,.6])});
  if(st.rm==='living')G.push([DATA.livMind,.3]);if(famS){G.push([DATA.fam[famS.id].mind||DATA.fam.nk.mind,.45]);if(famS.g)G.push([DATA.guestMind,.35])}if(st.act==='disco')G.push([DATA.discoMind,.8]);const td=domTrait();if(td)G.push([DATA.trMind[td],.08+.06*stageOf(td)]);{const P=PT();if(P)G.push([P.mind,.25])}const yd=yDiary();if(yd&&h<21)G.push([[recallLine(yd)],.2]);
- let r=G.reduce((a,g)=>a+g[1],0)*Math.random(),L=base;for(const g of G){r-=g[1];if(r<=0){L=g[0];break}}let x=pick(L);if(x===mindPick.l&&L.length>1)x=pick(L);mindPick.l=x;return x}
+ let r=G.reduce((a,g)=>a+g[1],0)*Math.random(),L=base;for(const g of G){r-=g[1];if(r<=0){L=g[0];break}}{const L2=L.filter(x=>mindOk(x,L));L=L2.length?L2:(base.filter(x=>mindOk(x,base)).length?base.filter(x=>mindOk(x,base)):base)}let x=pick(L);if(x===mindPick.l&&L.length>1)x=pick(L);mindPick.l=x;return x}
+// v0.49：客廳有人時不說「客廳好安靜」；講到某人的心聲，那個人要在場
+const MIND_EMPTY=/客廳好安靜|有人來就好了|是誰回來了嗎|現在有人在看嗎|一個人好寂寞|一個人有點太安靜|有沒有人想跟一顆球玩|是不是有人忘了我|有人在嗎/,MIND_FULL=/客廳好熱鬧|有客人|客人來的時候/;
+function mindOk(x,pool){const pres=famS?[famS.id,famS.g&&famS.g.id].filter(Boolean):[],ppl=!!famS&&st.rm==='living';
+ if(ppl&&MIND_EMPTY.test(x))return false;if(!(famS&&famS.g)&&MIND_FULL.test(x))return false;
+ if(pool===DATA.livMind||pool===DATA.guestMind||Object.values(DATA.fam).some(F=>F&&F.mind===pool)){for(const id of Object.keys(ART_ON)){const n=SN(id);if(n&&n.length>=2&&x.includes(n)&&!pres.includes(id))return false}if(/天狼星的人/.test(x)&&!pres.some(i=>(DATA.hgroup.sirius||[]).includes(i)))return false}
+ return true}
 
 let curToy='',ball={x:54,y:88,t:0,next:0,spin:0};
 function kickBall(dx,dy,dist){const L=Math.hypot(dx,dy)||1,nx=clamp(ball.x+dx/L*dist,8,92),ny=clamp(ball.y+dy/L*dist*.5,80,97);ball.spin+=(nx-ball.x)*28;ball.x=nx;ball.y=ny;ball.t=now();
@@ -1285,7 +1317,7 @@ function famTick(t){const h=new Date().getHours();
 
 
 function famGreet(){if(!famS||st.sl.on||advAnim||vis||mapMode)return;setTimeout(()=>{if(famS&&!st.sl.on&&!advAnim)go([R(40,66),96],'fam',R(10,16)*1000)},1800)}
-function famNeglect(t){if(!famS||famS.zz)return;const last=famS.lastT||famS.t0||t;if(t-last<18e4||t<(famS.negT||0))return;famS.negT=t+15e4;const N=DATA.neg[famS.id];if(!N)return;const m=pick(famS.called&&N.c?N.c:N.n);
+function famNeglect(t){if(!famS||famS.zz||talkBusy())return;const last=famS.lastT||famS.t0||t;if(t-last<18e4||t<(famS.negT||0))return;famS.negT=t+15e4;const N=DATA.neg[famS.id];if(!N)return;const m=pick(famS.called&&N.c?N.c:N.n);
  if(st.view==='living')nbub('fam',m,3);else toast(`（客廳傳來${NPCN(famS.id)}的聲音）「${m}」`);if(Math.random()<.6&&!st.sl.on&&!advAnim)go([R(40,66),96],'fam',R(10,16)*1000)}
 function npcMove(which){if(!famS)return;const o=which==='fam'?famS:famS.g,ot=which==='fam'?famS.g:famS;if(!o)return;let x=50;const ox=ot?(ot.x||(which==='fam'?30:82)):50;for(let i=0;i<12;i++){x=R(18,84);if((!ot||Math.abs(x-ox)>28)&&Math.abs(x-st.x)>10)break}if(ot&&Math.abs(x-ox)<=28)x=ox>51?ox-34:ox+34;
  o.x=+x.toFixed(1);o.y=+R(109,112).toFixed(1);const el=$('#'+which);if(el){el.classList.add('walking');clearTimeout(el._w);el._w=setTimeout(()=>el.classList.remove('walking'),2600)}render()}
@@ -1324,7 +1356,7 @@ const SIG={
  ls(w){st.coins+=12;st.s.hunger+=6;sayW(w,'零用錢！還有炸蟋蟀～小孩子就是要被寵的！',3);addLog('ルシナ給了tama醬零用錢（+12）和炸蟋蟀。');Math.random()<.5?TAMAW(w,'他媽……（咬了一口炸蟋蟀）','……脆脆的。意外地好吃。'):TAMAW(w,'他媽！！（把炸蟋蟀推回去）','腳太多了！')},
  mi(w){if(st.s.hunger<80){st.s.hunger+=22;st.s.happy+=5;sayW(w,pick(DATA.fam.mi.cook),3);dayHit('famcook');addLog('南煮了咖哩烏龍麵給tama醬吃。');TAMAW(w,'他媽～（吸烏龍麵）','南的咖哩烏龍麵，好好吃！')}else{st.s.hyg+=20;sayW(w,'……（把你抱起來，從頭到腳擦了一遍）乾淨了。',1);addLog('南把tama醬擦得乾乾淨淨。');TAMAW(w,'他媽。（亮晶晶）','被擦亮了。')}},
  tz(w){const P=PT(),txt=`你啊……是「${P.n}」那一型的吧。${P.d}……我說中了？`;sayW(w,txt,2);st.s.happy+=4;addLog('冬青看穿了tama醬的性格。');TAMAW(w,'他媽……（愣住）','……被看穿了。')},
- kn(w){if(st.knc>=6){sayW(w,'完、完結了……下一部……還在構思……',2);return}const n=st.knc;st.knc++;sayW(w,`這、這是第${n+1}章……請、請收下……`,2);sendLet('本鄉賢',DATA.knc[n],`《白色的球》第 ${n+1}／6 章`);toast('賢把小說原稿放進了信箱');addLog(`賢給了tama醬《白色的球》第${n+1}章。`)},
+ kn(w){if(st.knc>=6){sayW(w,'完、完結了……下一部……還在構思……',2);return}const n=st.knc;st.knc++;sayW(w,`這、這是第${n+1}章……請、請收下……`,2);sendLet('本鄉賢',DATA.knc[n],`《白色的球》第 ${n+1}／6 章`);st.let[0].k=1;toast('賢把小說原稿放進了信箱（已自動收藏）');addLog(`賢給了tama醬《白色的球》第${n+1}章。`)},
  st(w){st.s.happy+=8;st.s.energy-=6;sayW(w,'來啊來啊！哥哥的防守可是天狼星第一！（一球一球地擋下）……好啦好啦，讓你進一球。',2);addLog('tama醬和智玩了射門遊戲。');TAMAW(w,'他媽他媽！（不停把球滾過去）','再一球！')},
  nn(w){const first=!st.c.nnd;st.c.nnd++;st.s.happy+=8;const br=w==='stage'?'<br>':'\n',left=()=>DATA.nnSub.map((x,i)=>i).filter(i=>!nnHas(i));
   if(first){sayW(w,'畫、畫好了……是、是你……對不起畫得不好……',2);addLog('寧々畫了一幅tama醬。');toast('寧々把畫送給了tama醬，可以在「互動 → 裝修 → 掛畫」掛起來');alb('寧々畫了一幅tama醬，送給了它。');TAMAW(w,'他媽！（盯著畫看了很久）','我好可愛！');return}
@@ -1392,7 +1424,7 @@ function famDraw(){const f=$('#fam'),g=$('#guest');if(!f)return;const on=famS&&s
   if(famS.g){if(g.dataset.id!==famS.g.id){g.dataset.id=famS.g.id;g.querySelector('img').src=NI(ART_ON[famS.g.id],2)}g.style.left=(famS.g.x||30)+'%';g.style.top=(famS.g.y||108)+'%';g.style.zIndex=199;g.querySelector('.bub').className='bub'+(g.querySelector('.bub').classList.contains('on')?' on':'')+((famS.g.x||30)>62?' br':(famS.g.x||30)<38?' bl':'');}}}
 function rmswDraw(){const w=$('#rmsw');if(!w)return;const k=st.view+st.rm+(famS?famS.id+(famS.g?famS.g.id:''):'');if(w.dataset.k===k)return;w.dataset.k=k;
  w.innerHTML=`<button data-rm="bed" class="${st.view==='bed'?'on':''}">睡房${st.rm==='bed'?'<i class="tm"></i>':''}</button><button data-rm="living" class="${st.view==='living'?'on':''}">客廳${st.rm==='living'?'<i class="tm"></i>':''}${famS?'<small>有人</small>':''}</button>`}
-function nbub(which,msg,face){const el=$('#'+which);if(!el||el.hidden)return;const id=which==='fam'?famS.id:famS.g.id;el.querySelector('img').src=NI(ART_ON[id],face||2);const b=el.querySelector('.bub');b.textContent=msg;b.classList.add('on');b._ts=now();bubSoon();clearTimeout(el._t);el._t=setTimeout(()=>{b.classList.remove('on');el.querySelector('img').src=NI(ART_ON[id],1)},3800)}
+function nbub(which,msg,face,_r){const el=$('#'+which);if(!el||el.hidden)return;{const b0=el.querySelector('.bub');if(b0.classList.contains('on')&&now()-(b0._ts||0)<1500&&(_r||0)<3){setTimeout(()=>nbub(which,msg,face,(_r||0)+1),1600-(now()-(b0._ts||0)));return}}const id=which==='fam'?famS.id:famS.g.id;el.querySelector('img').src=NI(ART_ON[id],face||2);const b=el.querySelector('.bub');b.textContent=msg;b.classList.add('on');b._ts=now();bubSoon();clearTimeout(el._t);el._t=setTimeout(()=>{b.classList.remove('on');el.querySelector('img').src=NI(ART_ON[id],1)},3800)}
 function mfKeys(){return[['fish','FISH_3'],['shelf','SHELF_2'],['plush','KINAKU_DOLL'],['plush','KOROSAGI_DOLL']].filter(([k,m])=>slotShown(k)&&slotModel(k)===m).map(x=>x[1])}
 function mfLine(id){const K=mfKeys();if(!K.length)return null;const M=DATA.mf[pick(K)];return pick(M.id[id]||M.gen)}
 function extraTalk(id){const r=Math.random();if(DATA.meta[id]&&r<.1)return pick(DATA.meta[id]);const K=[['fish','FISH_3'],['shelf','SHELF_2'],['plush','KINAKU_DOLL'],['plush','KOROSAGI_DOLL']].filter(([k,m])=>slotShown(k)&&slotModel(k)===m).map(x=>x[1]);if(K.length&&r<.3){const M=DATA.mf[pick(K)];return pick(M.id[id]||M.gen)}if(r<.45){const L=nfLine(id);if(L)return L}if(vis&&(vis.rm||'bed')==='living'&&r<.7){const x=hmPick(id);if(x){setTimeout(()=>{if(vis){bub(x[1],1);setMas('h',1800)}},2400);return x[0]}}return null}
@@ -1631,7 +1663,7 @@ function retGreet(){const S=outSnap||{};outSnap=null;const was=id=>S.fam===id||S
  if(vis){const L=DATA.retM[vis.id],k=vis.out?'wait':'back';vis.out=0;vis.end=Math.max(vis.end,now()+18e4);vis.next=now()+12000;setView(vis.rm||'bed');setTimeout(()=>{if(vis&&L){bub(pick(L[k]),1);setMas('h',2200)}},700)}}
 function ai(t){if(mapMode)return outAi(t);if(docked){if(st.until>0&&st.act!=='sleep')st.until=Math.max(st.until,t+3000);return}humTick(t);if(st.act!==actSeen){actSeen=st.act;if(vis&&(vis.rm||'bed')==='bed'&&(st.act==='piano'||st.act==='disco'))setTimeout(()=>mScare(st.act,.65),900)}if(t-st.lastTouch>18e5&&t-qLone>6e5){qLone=t;pq('n',-.5)}
  if(st.sl.on){npcMoveTick(t);if((t>=st.sl.until&&st.s.energy>=95)||t>=st.sl.until+18e5||(new Date().getHours()>=6&&st.s.energy>=100&&t-st.sl.since>6e5))wakeUp(false);return}
- famTick(t);npcMoveTick(t);famNeglect(t);negTick(t);if(vis&&t>=vis.end)endVisit();if(vis&&t>=(vis.mv||0))frMove(t);if(vis&&t>=vis.next)visScene();if(vis&&!vis.out){if(!vis.lt)vis.lt=t;if(t-vis.lt>15e4&&t>(vis.ng||0)){vis.ng=t+12e4;const L=DATA.negM[vis.id];if(L&&st.view===(vis.rm||'bed'))bub(pick(L),1)}}
+ famTick(t);npcMoveTick(t);famNeglect(t);negTick(t);if(vis&&t>=vis.end)endVisit();if(vis&&t>=(vis.mv||0))frMove(t);if(vis&&t>=vis.next){if(talkBusy())vis.next=t+3000;else visScene()}if(vis&&!vis.out){if(!vis.lt)vis.lt=t;if(t-vis.lt>15e4&&t>(vis.ng||0)){vis.ng=t+12e4;const L=DATA.negM[vis.id];if(L&&st.view===(vis.rm||'bed'))bub(pick(L),1)}}
  if(st.act==='walk'){if(t>=st.until){if(st.pend){const P=st.pend;st.pend=null;st.rm=P.room;roomEnter(RMEX[P.room]);if(vis&&(vis.rm||'bed')===P.room)setTimeout(()=>mScare('enter',.35),700);go(P.spot,P.act,P.dur,P.room);render()}else if(nx)arrive()}return}
  if(st.req&&t>st.req.until){st.req=null;st.s.happy-=2;pq('t',.3);say('ignored')}
  if(t<st.until)return;
@@ -1708,7 +1740,7 @@ function tamaEv(o){const q=Array.isArray(o.sy[0])?pick(o.sy):o.sy;line(q);if(o.r
 var negNext=0,negPrev='';const negLast={};
 function hasF(k){const S=DATA.fm[k];return !!S&&(S.fixed||slotShown(k))&&slotRoom(k)===st.rm}
 function negTick(t){if(!negNext){negNext=t+R(3,6)*6e4;return}if(t<negNext)return;
- if(!evSeen()||['walk','eat','play','sleep'].includes(st.act)||st.req||rxn||st.ill||vis||t-st.evLast<6e4)return;
+ if(!evSeen()||['walk','eat','play','sleep','fam'].includes(st.act)||st.req||rxn||st.ill||vis||t-st.evLast<6e4||talkBusy())return;
  negNext=t+R(4,8)*6e4;const L=DATA.negEv.filter(e=>e.id!==negPrev&&t-(negLast[e.id]||0)>36e5&&(!e.w||e.w(st)));if(!L.length)return;
  const e=pick(L),x=e.x?e.x():'',f=v=>String(v).replace(/\{x\}/g,x);negLast[e.id]=t;negPrev=e.id;st.evLast=t;
  tamaEv({sy:pick(e.sy).map(f),an:e.an,fx:e.fx,rx:e.rx});st.s.happy-=e.h;st.lastAct=t;fix();addLog(f(e.t));render();save()}
@@ -1716,7 +1748,7 @@ function negTick(t){if(!negNext){negNext=t+R(3,6)*6e4;return}if(t<negNext)return
 let evT=0;
 function evCheck(){const t=now();if(t-evT<15000)return;evT=t;keepCheck();
  for(const a of DATA.ach)if(!st.ach[a[0]]&&a[3](st)){st.ach[a[0]]=t;st.coins+=5;st.s.fr+=3;addLog(`解鎖成就「${a[1]}」`);{dayHit('ach',a[1]);const ar=Object.values(DATA.arts).find(A=>A.ach===a[0]);toast(`成就：${a[1]}（+5 枚）${ar?'・獲得掛畫「'+ar.n+'」':''}`);if(ar)addLog(`得到掛畫「${ar.n}」，可以在裝修裏掛上。`)}}
- for(const e of DATA.events){const key=e.id+(e.r?dk():'');if(st.ev[key]||!e.w(st))continue;if(e.sy&&!evSeen())continue;if(e.k==='let'&&vis&&e.f===FR(vis.id).name)continue;if(e.k!=='let'&&t-st.evLast<24e4)continue;
+ for(const e of DATA.events){const key=e.id+(e.r?dk():'');if(st.ev[key]||!e.w(st))continue;if(e.sy&&(!evSeen()||talkBusy()))continue;if(e.k==='let'&&vis&&e.f===FR(vis.id).name)continue;if(e.k!=='let'&&t-st.evLast<24e4)continue;
   st.ev[key]=1;const m=typeof e.t==='function'?e.t(st):e.t;fix();
   if(e.k==='let'){let mm=String(m),g='';const a=mm.match(/^(.*?)獲得(.+)$/);if(a){mm=a[1];g=a[2]}const b=mm.match(/附上(軍費|慰勞金) ?(\d+) ?枚。?/);if(b){g=b[1]+' '+b[2]+' 枚';mm=mm.replace(b[0],'')}st.let.unshift({t,f:e.f,m:mm,u:1,g});trimLet();toast('收到一封信，在「互動 → 信箱」')}
   else if(e.sy){st.evLast=t;alb(m);tamaEv(e)}
@@ -1798,7 +1830,7 @@ const asNpc=(c,id,tag)=>({...c,id,art:ART_ON[id],talk:c.ntalk||TALK[id],tag:c.ni
 const clerkSt={};
 const nightShift=()=>{const h=new Date().getHours();return h>=23||h<7};
 function clerk(kind){const c=clerkSt[kind],t=now(),L0=kind==='food'&&nightShift()?Object.entries(DATA.nclerk).filter(([id])=>ART_ON[id]).map(([id,N])=>{const b=[...DATA.clerks.food,...DATA.clerks.goods].find(x=>x.id===id);return {id,spr:id,...b,n:N.n||(b&&b.n),greet:N.greet,buy:N.buy,poor:N.poor,ntalk:N.talk,night:1}}):DATA.clerks[kind].filter(x=>ART_ON[x.id]),L=L0.filter(x=>!atHome(x.id)).length?L0.filter(x=>!atHome(x.id)):L0;if(c&&t-c.t<6e5){const f=L.find(x=>x.id===c.id&&!!x.night===!!c.night);if(f){meet(f.id);return[f,false]}}const n=pick(L);clerkSt[kind]={id:n.id,t,hit:0,night:n.night};meet(n.id);return[n,true]}
-let goodsTab='toy',foodTab='food',furnSub='window';const GTABS=[['toy','玩具'],['furn','家具'],['deco','壁紙']],FTABS=[['food','食物'],['bath','洗澡'],['col','收藏']];
+let goodsTab='toy',foodTab='food',furnSub='window';const GTABS=[['toy','玩具'],['furn','家具'],['deco','壁紙']],FTABS=[['food','食物'],['bath','洗澡']];
 const FSG=[['g_top','小櫃子',['stand','fish','music','pc']],['g_corner','角落',['piano','easel','scope']]],fsSlots=k=>{const g=FSG.find(x=>x[0]===k);return g?g[2]:DATA.fm[k]?[k]:[]};
 function shopGrid(kind){const L=lv(),all=DATA.items.filter(i=>i.p),list=(kind==='food'?all.filter(i=>i.t===foodTab):all.filter(i=>goodsTab==='deco'?ED(i):i.t===goodsTab)).sort((a,b)=>a.lv-b.lv||a.p-b.p);
  const cards=list.map(i=>{const o=st.inv[i.id],cnt=i.t==='food'||i.cons,lock=L<i.lv,fmS=i.t==='furn'&&Object.values(DATA.fm).find(S=>S.item===i.id),pic=lock?`<span class="gimg">${ICON('lock')}</span>`:ED(i)?`<i class="sw big" style="background:${i.e};${SWP(i.e)}"></i>`:fmS?`<span class="gimg">${mthumb(fmS.ms[0][0])}</span>`:i.im||(BIN.toy&&BIN.toy[i.id])?fimg(i,'gimg'):i.t==='col'?`<span class="gimg">${ICON('gift')}</span>`:`<span class="gimg">${i.e}</span>`;
@@ -2367,6 +2399,7 @@ function outing(id){const p=PL(id);if(!placeOk(p))return;const paid=p.fee&&!(p.f
  let extra=[];if(p.meet){const ms=p.meet.filter(k=>ART_ON[k]&&DATA.enc[k]&&!atHome(k));if(ms.length&&Math.random()<p.mp){const k=pick(ms);const was=st.met[k];meet(k);evs[1]=[pick(was&&DATA.enc2[k]?DATA.enc2[k]:DATA.enc[k]),{happy:4},k];if(!was&&!FAMILY.includes(k))extra.push(`認識了${NPCN(k)}，之後可以在「手帳 → 朋友 → 人類」打電話了。`)}}
  if(id==='rink'){const o=st.skate;st.skate=Math.min(5,st.skate+1);if(st.skate>o)extra.push(`溜冰技術提升到 Lv.${st.skate}「${DATA.skateT[st.skate-1]}」！${st.skate===2?'之後在家裏，tama醬偶爾會用滑的走路。':st.skate===3?'下次來冰球場，可以在場邊當天狼星的臨時吉祥物賺零用錢。':st.skate===5?'成為冰上舞者了！':''}`);if(o>=3){const c=Math.floor(R(10,21));st.coins+=c;extra.push(`在場邊當天狼星的臨時吉祥物，觀眾很喜歡，得到 ${ICON('coin')}${c}。`)}}
  if(p.note&&Math.random()<.5+CF().learn){for(let i=0;i<1;i++){const left=DATA.notes.map((_,j)=>j).filter(j=>!st.notes[j]);if(!left.length)break;const j=pick(left);st.notes[j]=1;extra.push(`學到了地球知識：「${DATA.notes[j]}」`)}}
+ {const pc=pcolDrop(id,.32);if(pc)extra.push(`撿到了收藏品「${pc.n}」！（在「手帳 → 回憶 → 收藏」可以看到）`)}
  if(id==='aquarium'&&Math.random()<.25){extra.push('在紀念品店的角落，發現了一群和tama醬一模一樣的小玩偶。它們眨了眨眼——是塔瑪星的先遣隊！大家說好，誰都不准告訴地球人。');sendLet('先遣隊（水族館紀念品店角落）','tama！我們在紀念品店的角落很好。今天有一個小孩把我們其中一個買走了，大家都很羨慕。下次再來看我們。','')}
  if(id==='park'&&Math.random()<.3){const it=pick(['fishdry','bubble','skewer']);st.inv[it]=(st.inv[it]||0)+1;extra.push(`在草地上撿到了${(IT(it)||{}).n||'一樣東西'}。`)}
  if(id==='park'&&lv()>=5&&Math.random()<.45){const f=pick(FRS);evs[2]=[`在公園遇到了${f.name}，一起追了一會兒球。`,{happy:4,fs:[f.id,4]}]}
@@ -2458,7 +2491,7 @@ function fishAct(){const f=FS;if(!f||f.ended)return;const win=[800,950,1300,1700
  else if(f.state==='wait'){f.T.forEach(clearTimeout);f.got.push('（太早了）');fishNext('太早拉竿，魚嚇跑了。')}
  else if(f.state==='caught'){fishNext(f.msg)}
  else if(f.state==='bite'){f.T.forEach(clearTimeout);const c=fishPick();if(c.junk){const j=c.junk,m=getJunk(j);f.got.push(j[1]);f.state='caught';f.pop={svg:junkIcon(j[0]),n:j[1]};f.msg=`撈到了：${j[1]}！${m}`;dayHit('catch',j[1]);return fishDraw(f.msg)}
-  const x=c.fish,nw=!st.fish[x[0]];st.fish[x[0]]=(st.fish[x[0]]||0)+1;st.coins+=FCOIN[x[2]];if(Math.random()<.35)st.inv.fishdry=(st.inv.fishdry||0)+1;f.got.push(x[1]);if(nw){f.newf.push(x[1]);dayHit('fishnew',x[1])}dayHit('fish',x[1]);
+  const x=c.fish,nw=!st.fish[x[0]];st.fish[x[0]]=(st.fish[x[0]]||0)+1;st.coins+=FCOIN[x[2]];{const pc=pcolDrop('fishing',.07);if(pc)setTimeout(()=>toast(`魚的旁邊還纏着一樣東西：收藏品「${pc.n}」！`),1400)}if(Math.random()<.35)st.inv.fishdry=(st.inv.fishdry||0)+1;f.got.push(x[1]);if(nw){f.newf.push(x[1]);dayHit('fishnew',x[1])}dayHit('fish',x[1]);
   f.state='caught';f.pop={svg:fishIcon(x[0]),n:x[1],nw};f.msg=`釣到了：${x[1]}（${STARS(x[2])}）！${nw?'【圖鑑新發現】':''}賣了 ${FCOIN[x[2]]} 金幣。`;fishDraw(f.msg)}}
 function fishEnd(quiet,msg){const f=FS;f.ended=1;f.T.forEach(clearTimeout);applyFx({happy:10,fr:4});const m=`去河邊釣魚，收穫：${f.got.join('、')||'沒有'}。`;addLog(m);alb(m);endPlace();fishReward();save();
  if(quiet)return toast('tama醬從河邊回來了');show(GH('河邊釣魚・回來了',0,'rod','sky')+`<div class="card">${msg}</div><div class="card"><b>收穫</b><br>${f.got.join('、')}${f.newf.length?`<br><small class="rw">圖鑑新發現：${f.newf.join('、')}</small>`:''}</div><button class="wide" data-c="1">好</button>`);react('joy')}
@@ -2556,14 +2589,17 @@ let achTab='care';
 const ACHC=[['care','生活',['a1','a2','a7','a8','a11','a13','a15']],['soc','朋友',['a3','a12','k1','k9','h1','h2','fam3','yz8','nn1','nn8','kn6']],['col','收藏',['a5','a6','a10','a14','col8','col25']],['out','外出',['a9','a4','f10','f20','n10','n20','sk5']]];
 function achCats(){const seen=new Set(),r=ACHC.map(([k,n,ids])=>{const L=ids.map(i=>DATA.ach.find(a=>a[0]===i)).filter(Boolean);L.forEach(a=>seen.add(a[0]));return[k,n,L]});const rest=DATA.ach.filter(a=>!seen.has(a[0]));if(rest.length)r[0][2].push(...rest);return r}
 var colTab='item';
+const NNARTS=()=>Object.entries(DATA.arts).filter(([k,A])=>A.nn!=null);
+const PCOLP=[['park','公園'],['library','圖書館'],['aquarium','水族館'],['rink','冰球場'],['school','學校'],['fishing','河邊釣魚']];
 function openRec(tab='alb'){if(tab==='note'){colTab='note';tab='col'}const T=[['alb','大事記'],['dia','日記'],['pc','明信片'],['col','收藏'],['ach','成就']];
  let h=GH('回憶',0,'book','book')+`<div class="tabs t5">${T.map(([k,n])=>`<button data-t="${k}" class="${k===tab?'on':''}">${n}${k==='let'&&st.let.some(l=>l.u)?'<i class="dotin"></i>':''}</button>`).join('')}</div>`;
  if(tab==='alb')h+=`<div class="card">遊戲開始：${fmt(st.born)}　第${days()}天</div>`+(st.alb.map(a=>`<div class="card"><small>${fmt(a.t)}</small><br>${a.m}</div>`).join('')||'<div class="card">還沒有特別的回憶</div>');
- else if(tab==='col'){if(colTab==='item')colTab='shop';const fN=DATA.figs.filter(f=>st.fig[f.id]).length,own=i=>st.inv[i.id],S0=DATA.items.filter(i=>i.t==='col'&&!i.gift),Gf=DATA.items.filter(i=>i.gift),kpN=FRS.reduce((a,f)=>a+(st.keep[f.id]||[]).length,0),kpT=FRS.reduce((a,f)=>a+(DATA.keep[f.id]||[]).length,0),CT=`<div class="tabs t5 ctabs">${[['shop','商店',S0.filter(own).length+'/'+S0.length],['hum','人類',Gf.filter(own).length+'/'+Gf.length],['mas','吉祥物',kpN+'/'+kpT],['fig','盲盒',fN+'/'+DATA.figs.length],['note','筆記',Object.keys(st.notes).length+'/'+DATA.notes.length]].map(([k,n,c])=>`<button data-ct="${k}" class="${colTab===k?'on':''}">${n}<small>${c}</small></button>`).join('')}</div>`;h+=CT;
+ else if(tab==='col'){if(colTab==='item'||colTab==='shop')colTab='out';const fN=DATA.figs.filter(f=>st.fig[f.id]).length,own=i=>st.inv[i.id],S0=DATA.items.filter(i=>i.t==='col'&&!i.gift),Gf=DATA.items.filter(i=>i.gift),kpN=FRS.reduce((a,f)=>a+(st.keep[f.id]||[]).length,0),kpT=FRS.reduce((a,f)=>a+(DATA.keep[f.id]||[]).length,0),CT=`<div class="tabs t6 ctabs">${[['out','出門',S0.filter(own).length+'/'+S0.length],['hum','人類',Gf.filter(own).length+'/'+Gf.length],['act','互動',(st.yzs||[]).length+(st.knc||0)+NNARTS().filter(a=>nnHas(a[1].nn)).length+'/'+(DATA.yzs.length+6+NNARTS().length)],['mas','吉祥物',kpN+'/'+kpT],['fig','盲盒',fN+'/'+DATA.figs.length],['note','筆記',Object.keys(st.notes).length+'/'+DATA.notes.length]].map(([k,n,c])=>`<button data-ct="${k}" class="${colTab===k?'on':''}">${n}<small>${c}</small></button>`).join('')}</div>`;h+=CT;
   const card=(i,hint)=>own(i)?`<div class="card colc">${ICON('gift')}<b>${i.n}</b><br><small>${i.d}</small><br><small class="rw">${cfTxt(i.cf)}</small></div>`:`<div class="card colc unk">${ICON('lock')}<b>？？？</b><br><small>${hint}</small></div>`;
-  if(colTab==='shop'){const cf=CF(),sum=[];for(const k in cf.dec)if(cf.dec[k])sum.push(cfTxt({t:'dec',k,v:cf.dec[k]}));['daily','disc','cook'].forEach(k=>{if(cf[k])sum.push(cfTxt({t:k,v:cf[k]}))});['learn','adv','call'].forEach(k=>{if(cf[k])sum.push(cfTxt({t:k,v:cf[k]}))});if(cf.vis)sum.push(cfTxt({t:'vis'}));if(cf.fam)sum.push(cfTxt({t:'fam'}));if(cf.ik<1.5)sum.push(cfTxt({t:'ik',v:cf.ik}));if(st.inv.c2)sum.push('水族館免門票');
-   h+=`<div class="card"><b>商店的收藏品　${S0.filter(own).length}／${S0.length}</b><br><small>在便利店的「收藏」買。收藏品（包括人類的贈禮和吉祥物的紀念品）放着就有效果，不用裝備。</small>${sum.length?'<br><b>目前全部收藏的效果：</b>'+sum.join('、'):''}</div>`+S0.map(i=>card(i,`便利店有賣（Lv.${i.lv}）`)).join('')}
-  else if(colTab==='hum'){h+=`<div class="card"><b>人類的贈禮　${Gf.filter(own).length}／${Gf.length}</b><br><small>和對方「一起做點甚麼」（招牌互動）時，有機會收到。</small></div>`+Gf.map(i=>card(i,st.met[i.gift]?`和${NPCN(i.gift)}一起做點甚麼時，有機會收到。`:'還沒認識的人送的。')).join('')+`<b class="sub">特別互動的收藏</b>`+[['yz','柚的紀念品'],['kn','賢的小說'],['nn','寧々的畫']].map(([id,n])=>st.met[id]?`<div class="card"><b>${n}</b>${humExtra(id)||'<br><small>還沒有。和對方一起做點甚麼吧。</small>'}</div>`:`<div class="card colc unk">${ICON('lock')}<b>？？？</b><br><small>還沒認識的人。</small></div>`).join('')}
+  if(colTab==='out'){const cf=CF(),sum=[];for(const k in cf.dec)if(cf.dec[k])sum.push(cfTxt({t:'dec',k,v:cf.dec[k]}));['daily','disc','cook'].forEach(k=>{if(cf[k])sum.push(cfTxt({t:k,v:cf[k]}))});['learn','adv','call'].forEach(k=>{if(cf[k])sum.push(cfTxt({t:k,v:cf[k]}))});if(cf.vis)sum.push(cfTxt({t:'vis'}));if(cf.fam)sum.push(cfTxt({t:'fam'}));if(cf.ik<1.5)sum.push(cfTxt({t:'ik',v:cf.ik}));if(st.inv.c2)sum.push('水族館免門票');
+   h+=`<div class="card"><b>出門撿到的收藏品　${S0.filter(own).length}／${S0.length}</b><br><small>去公園、圖書館、水族館、冰球場、學校和河邊時，有機會撿到。收藏品（包括人類的贈禮和吉祥物的紀念品）放着就有效果，不用裝備。</small>${sum.length?'<br><b>目前全部收藏的效果：</b>'+sum.join('、'):''}</div>`+PCOLP.map(([pl,pn])=>{const L=S0.filter(i=>i.pl===pl);return L.length?`<b class="sub">${pn}　${L.filter(own).length}／${L.length}</b>`+L.map(i=>card(i,`在${pn}有機會撿到。`)).join(''):''}).join('')+(S0.some(i=>!i.pl)?`<b class="sub">其他</b>`+S0.filter(i=>!i.pl).map(i=>card(i,'')).join(''):'')}
+  else if(colTab==='hum'){h+=`<div class="card"><b>人類的贈禮　${Gf.filter(own).length}／${Gf.length}</b><br><small>和對方「一起做點甚麼」（招牌互動）時，有機會收到。</small></div>`+Gf.map(i=>card(i,st.met[i.gift]?`和${NPCN(i.gift)}一起做點甚麼時，有機會收到。`:'還沒認識的人送的。')).join('')}
+  else if(colTab==='act'){const yz=st.yzs||[],NA=NNARTS();h+=`<div class="card"><b>特別互動的收藏</b><br><small>和柚、賢、寧々「一起做點甚麼」時收到的東西。</small></div>`+`<b class="sub">柚的紀念品　${yz.length}／${DATA.yzs.length}</b><div class="keep">${DATA.yzs.map((y,i)=>yz.includes(i)?`<div class="kp">${ICON('gift')}<b>${y.n}</b><br><small>${y.d}</small></div>`:`<div class="kp lk">${ICON('lock')}<small>還沒收到</small></div>`).join('')}</div>`+`<b class="sub">賢的小說《白色的球》　${st.knc||0}／6 章</b><div class="card"><small>${st.knc?`已收到 ${st.knc} 章，原稿放在信箱（已自動收藏）。`:'還沒收到。和賢一起做點甚麼吧。'}</small></div>`+`<b class="sub">寧々的畫　${NA.filter(a=>nnHas(a[1].nn)).length}／${NA.length}</b><div class="nng">${NA.map(([k,A])=>nnHas(A.nn)?`<div class="nnc">${A.svg}<small>${A.n}</small></div>`:`<div class="nnc lk"><span>${ICON('lock')}</span><small>寧々還沒畫</small></div>`).join('')}</div><p class="hint">寧々的畫也可以在「互動 → 裝修 → 畫作」掛在畫框上。</p>`}
   else if(colTab==='mas'){h+=`<div class="card"><b>吉祥物的紀念品　${kpN}／${kpT}</b><br><small>友情到 40／70／100 時會寄來。每件善良的貓的紀念品：心情下降慢 2%；凶腹袋：體力下降慢 2%；コロサギ：大冒險冷卻 −2%。</small></div>`+FRS.map(f=>`<b class="sub">${f.name}　${(st.keep[f.id]||[]).length}／${(DATA.keep[f.id]||[]).length}</b>`+keepHtml(f)).join('')}
   else 
   if(colTab==='fig'){h+=`<div class="card"><b>盲盒公仔　${fN}／${DATA.figs.length}</b><br><small>用「泡泡沐浴球」洗澡，溶化後會浮出一顆膠囊。大獎是「朋友召喚券」（現在有 ${st.inv.sumtk||0} 張）。</small></div>`+[['neko','善良的貓'],['kin','凶腹袋'],['koro','コロサギ'],['tama','tama醬']].map(([m,mn])=>{const L=DATA.figs.filter(f=>f.m===m);return `<b class="sub">${mn}　${L.filter(f=>st.fig[f.id]).length}／${L.length}</b><div class="figg">${L.map(f=>st.fig[f.id]?`<div class="figc${f.r?' rare':''}"><img src="${figSrc(f)}" alt="" class="${f.m==='tama'?'gt':''}"><small>${f.n}${st.fig[f.id]>1?` ×${st.fig[f.id]}`:''}</small></div>`:`<div class="figc unk"><img src="${figSrc(f)}" alt="" class="${f.m==='tama'?'gt':''}"><small>？？？</small></div>`).join('')}</div>`}).join('')}
@@ -2616,7 +2652,7 @@ function cheatAll(){const T=now();st.s.fr=Math.max(st.s.fr,th(12)+1);
  Object.values(DATA.fm).forEach(S=>S.ms.forEach(m=>st.inv['m_'+m[0]]=1));
  FISHL.forEach(f=>{if(!st.fish[f[0]])st.fish[f[0]]=1});['5','10','15','20','25','30'].forEach(k=>st.fishRw[k]=1);JUNKL.forEach(j=>{if(!st.junk[j[0]])st.junk[j[0]]=1});st.tix.movie=(st.tix.movie||0)+1;st.tix.stage=(st.tix.stage||0)+1;st.inv.disco=1;if(!st.furn.includes('disco'))st.furn.push('disco');
  DATA.ach.forEach(a=>{if(!st.ach[a[0]])st.ach[a[0]]=T});Object.keys(DATA.hname).forEach(k=>st.met[k]=1);DATA.notes.forEach((_,j)=>st.notes[j]=1);Object.keys(DATA.tut).forEach(k=>st.tut[k]=1);st.coins=Math.max(st.coins,9999);st.c.nnd=Math.max(st.c.nnd,1);st.c.nnb=(1<<DATA.nnSub.length)-1;
- DATA.items.filter(i=>i.gift||i.t==='col').forEach(i=>st.inv[i.id]=1);FRS.forEach(f=>st.keep[f.id]=(DATA.keep[f.id]||[]).map((_,i)=>i));st.yzs=DATA.yzs.map((_,i)=>i);st.knc=6;DATA.figs.forEach(f=>st.fig[f.id]=Math.max(1,st.fig[f.id]||0));st.inv.sumtk=(st.inv.sumtk||0)+3;
+ DATA.items.filter(i=>i.gift||i.t==='col').forEach(i=>st.inv[i.id]=1);FRS.forEach(f=>st.keep[f.id]=(DATA.keep[f.id]||[]).map((_,i)=>i));st.yzs=DATA.yzs.map((_,i)=>i);for(let n=st.knc||0;n<6;n++){sendLet('本鄉賢',DATA.knc[n],`《白色的球》第 ${n+1}／6 章`);st.let[0].k=1}st.knc=6;DATA.figs.forEach(f=>st.fig[f.id]=Math.max(1,st.fig[f.id]||0));st.inv.sumtk=(st.inv.sumtk||0)+3;
  lastLv=lv();addLog('輸入了神秘的密碼：全部解鎖。');decor();save();close();render();toast('全部內容已解鎖')}
 function cheatFull(){for(const k in st.s)if(k!=='fr')st.s[k]=100;st.ill=null;st.skw=[];if(st.sl.on)st.sl.until=Math.min(st.sl.until,now());addLog('輸入了神秘的密碼：tama醬長到了16000公分（數值全滿）。');save();close();render();toast('數值全滿')}
 async function readCode(raw){const c=(raw||'').replace(/\s+/g,'');if(!c)return toast('請先貼上存檔碼');if(c.toLowerCase()==='tamatama')return cheatAll();if(c.toLowerCase()==='tamaopen'){st.allOpen=st.allOpen?0:1;save();close();return toast(st.allOpen?'所有地點全天開放（再輸入一次可以關掉）':'地點恢復正常營業時間')}if(c.toLowerCase()==='tama16000cm')return cheatFull();if(c[0]==='{')return importSave(c);
